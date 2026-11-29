@@ -72,31 +72,40 @@
     "author": "Tingrui Huang, Yuanyuan Deng, Qingren Yao, Joaquin Vanschoren, Mykola Pechenizkiy, Songgaojun Deng"
   },
   {
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-29T02:24:23",
+    "author": "ChrisArchitect · 259 pts · 71 comments"
+  },
+  {
     "title": "Show HN: I made a tiny live replica of SFO",
     "url": "https://tinysfo.com/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-11-28T20:19:37",
-    "author": "eiiot · 278 pts · 99 comments"
+    "author": "eiiot · 458 pts · 133 comments"
   },
   {
-    "title": "Audible removes download option for purchased audiobooks",
-    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-11-28T11:51:27",
-    "author": "DeepLogin · 1078 pts · 427 comments"
+    "published": "2026-11-28T22:12:15",
+    "author": "p2detar · 305 pts · 138 comments"
   },
   {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-11-28T10:37:40",
-    "author": "abedelez · 913 pts · 349 comments"
+    "published": "2026-11-28T21:41:36",
+    "author": "notfried · 370 pts · 229 comments"
   },
   {
     "title": "Gmail \"Send as\" ends January 2027",
@@ -105,7 +114,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-11-28T20:07:37",
-    "author": "tombakerbuilds · 270 pts · 181 comments"
+    "author": "tombakerbuilds · 412 pts · 226 comments"
   },
   {
     "title": "Silently degrading the model's capabilities is sabotage",
@@ -114,34 +123,43 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-11-28T15:55:54",
-    "author": "tosh · 630 pts · 254 comments"
+    "author": "tosh · 820 pts · 333 comments"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-11-28T11:57:04",
-    "author": "homarp · 259 pts · 85 comments"
+    "published": "2026-11-28T17:12:25",
+    "author": "jvanderbot · 238 pts · 91 comments"
   },
   {
-    "title": "Farewell",
-    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-11-28T11:42:26",
-    "author": "nolist_policy · 1021 pts · 410 comments"
+    "published": "2026-11-28T11:51:27",
+    "author": "DeepLogin · 1320 pts · 487 comments"
   },
   {
-    "title": "Diablo II",
-    "url": "https://www.filfre.net/2026/11/diablo-ii/",
-    "source": "HackerNews",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-11-28T09:54:19",
-    "author": "doppp · 250 pts · 92 comments"
+    "region": "cn",
+    "published": "2026-11-29T10:00:00",
+    "author": "作者：Craig Risi"
+  },
+  {
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-11-29T10:00:00",
+    "author": "AICon 全球人工智能开发与应用大会"
   },
   {
     "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
@@ -216,22 +234,40 @@
     "author": "作者：Leela Kumili"
   },
   {
-    "title": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-    "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "url": "https://www.qbitai.com/2026/11/513721.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-11-27T13:00:00",
-    "author": "作者：Leela Kumili"
+    "published": "2026-11-29T06:48:54",
+    "author": "林, 方舟"
   },
   {
-    "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
-    "url": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "url": "https://www.qbitai.com/2026/11/513695.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-11-27T10:00:00",
-    "author": "AICon 全球人工智能开发与应用大会"
+    "published": "2026-11-29T06:37:47",
+    "author": "林, 方舟"
+  },
+  {
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "url": "https://www.qbitai.com/2026/11/513627.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-11-29T04:20:03",
+    "author": "Jay"
+  },
+  {
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "url": "https://www.qbitai.com/2026/11/513611.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-11-29T03:30:12",
+    "author": "Jay"
   },
   {
     "title": "200亿美元…史上最贵AI自媒体",
@@ -259,24 +295,6 @@
     "region": "cn",
     "published": "2026-11-28T12:53:02",
     "author": "听雨"
-  },
-  {
-    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-    "url": "https://www.qbitai.com/2026/11/513463.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-11-28T12:25:48",
-    "author": "听雨"
-  },
-  {
-    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "url": "https://www.qbitai.com/2026/11/513428.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-11-28T05:54:46",
-    "author": "henry"
   },
   {
     "title": "elementalsouls/Claude-BugHunter",
@@ -1044,22 +1062,13 @@
     "author": ""
   },
   {
-    "title": "世卫：全球近三成少女曾遭遇身体与性暴力，如何预防与保护？",
-    "url": "https://www.caixin.com/2026-11-28/102509506.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-11-28T01:32:46",
-    "author": ""
-  },
-  {
-    "title": "荷兰大臣：如果美国立法加强对华出口管制，将要求其不执行",
-    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_11_27_910116_s.shtml",
+    "title": "西班牙今日大选，桑切斯能否挡住右翼浪潮？",
+    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_11_29_910354_s.shtml",
     "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-11-27T03:49:36",
-    "author": "陈言丁仁方潘锡堂世界科先声赵熙京杰弗里·萨克斯苏恒王骁翁德热伊·多斯塔尔南极土著韩吉元秦测皓江宇舟沈逸科工力量李翔张逸华雁默薛亮王腾飞盖伊·克里斯滕森观·世音沈逸世界科先声贾敏松岛泰胜诺伊里·罗塞托 斯蒂芬妮·布里托李昀常洛闻迈克尔·沙克尔顿世界科先声杨建初沈晓敏柳金财文少卿王广涛王世纯张维为范勇鹏贾卫列林明正吴心伯刘军星期六书房杰弗里·辛顿唐湘龙王丰沈逸心智观察所刘宗义高志凯图观中国世界科先声阿提拉·格朗皮埃尔刘秉叡张维为"
+    "published": "2026-11-29T06:31:00",
+    "author": ""
   },
   {
     "title": "“2028年，中国AI芯片将占国内市场88%”",
@@ -1080,21 +1089,12 @@
     "author": ""
   },
   {
-    "title": "马来西亚总理安瓦尔：中国在南海谈判中“很讲道理”",
-    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_11_24_909773_s.shtml",
-    "source": "观察者网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-11-24T14:42:00",
-    "author": ""
-  },
-  {
-    "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
-    "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
+    "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+    "url": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
     "source": "BBC 中文",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-11-28T20:44:05",
+    "published": "2026-11-29T04:35:13",
     "author": ""
   },
   {
@@ -1161,31 +1161,40 @@
     "author": ""
   },
   {
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-11-29T02:24:23",
+    "author": "ChrisArchitect · 261 pts · 71 comments"
+  },
+  {
     "title": "Show HN: I made a tiny live replica of SFO",
     "url": "https://tinysfo.com/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-11-28T20:19:37",
-    "author": "eiiot · 280 pts · 99 comments"
+    "author": "eiiot · 458 pts · 133 comments"
   },
   {
-    "title": "Audible removes download option for purchased audiobooks",
-    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-11-28T11:51:27",
-    "author": "DeepLogin · 1079 pts · 427 comments"
+    "published": "2026-11-28T22:12:15",
+    "author": "p2detar · 305 pts · 138 comments"
   },
   {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-11-28T10:37:40",
-    "author": "abedelez · 914 pts · 349 comments"
+    "published": "2026-11-28T21:41:36",
+    "author": "notfried · 370 pts · 229 comments"
   },
   {
     "title": "Gmail \"Send as\" ends January 2027",
@@ -1194,7 +1203,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-11-28T20:07:37",
-    "author": "tombakerbuilds · 271 pts · 181 comments"
+    "author": "tombakerbuilds · 412 pts · 226 comments"
   },
   {
     "title": "Silently degrading the model's capabilities is sabotage",
@@ -1203,34 +1212,43 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-11-28T15:55:54",
-    "author": "tosh · 630 pts · 254 comments"
+    "author": "tosh · 820 pts · 334 comments"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-11-28T11:57:04",
-    "author": "homarp · 260 pts · 85 comments"
+    "published": "2026-11-28T17:12:25",
+    "author": "jvanderbot · 238 pts · 91 comments"
   },
   {
-    "title": "Farewell",
-    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-11-28T11:42:26",
-    "author": "nolist_policy · 1021 pts · 410 comments"
+    "published": "2026-11-28T11:51:27",
+    "author": "DeepLogin · 1320 pts · 487 comments"
   },
   {
-    "title": "Diablo II",
-    "url": "https://www.filfre.net/2026/11/diablo-ii/",
-    "source": "HackerNews",
-    "topic": "技术圈",
+    "title": "siyuan-note/siyuan 发布 v3.9.0-alpha.9",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-alpha.9",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026-11-28T09:54:19",
-    "author": "doppp · 250 pts · 92 comments"
+    "published": "2026-11-29T02:08:39",
+    "author": "github-actions[bot]"
+  },
+  {
+    "title": "siyuan-note/siyuan 发布 v3.9.0-alpha.10",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-alpha.10",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-11-29T05:55:56",
+    "author": "github-actions[bot]"
   },
   {
     "title": "siyuan-note/siyuan 发布 v3.9.0-alpha.8",
@@ -1239,15 +1257,6 @@
     "topic": "GitHub 动态",
     "region": "intl",
     "published": "2026-11-28T12:23:26",
-    "author": "github-actions[bot]"
-  },
-  {
-    "title": "siyuan-note/siyuan 发布 v3.9.0-alpha.7",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-alpha.7",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-11-28T06:42:36",
     "author": "github-actions[bot]"
   },
   {
