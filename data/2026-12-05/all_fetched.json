@@ -72,31 +72,31 @@
     "author": "Jonathan Liu, Alex L. Zhang, Seth Karten"
   },
   {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-05T00:32:42",
+    "author": "maplet · 559 pts · 248 comments"
+  },
+  {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "url": "https://an.dywa.ng/ecc.html",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-04T16:00:11",
-    "author": "cbeuw · 759 pts · 541 comments"
+    "author": "cbeuw · 882 pts · 609 comments"
   },
   {
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-04T18:03:19",
-    "author": "speckx · 300 pts · 171 comments"
-  },
-  {
-    "title": "Into which trinitarian heresy hath ye fallen?",
-    "url": "https://blesswrong.com",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-04T17:48:54",
-    "author": "rachelshu · 354 pts · 261 comments"
+    "published": "2026-12-04T22:28:51",
+    "author": "lumpa · 250 pts · 101 comments"
   },
   {
     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -105,25 +105,25 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-04T15:44:29",
-    "author": "kls0e · 406 pts · 151 comments"
+    "author": "kls0e · 510 pts · 177 comments"
   },
   {
-    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-04T17:56:12",
-    "author": "gnabgib · 205 pts · 63 comments"
+    "published": "2026-12-04T17:48:54",
+    "author": "rachelshu · 477 pts · 352 comments"
   },
   {
-    "title": "I just heard from a reliable source that ECC P-256 was broken",
-    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-04T21:25:29",
-    "author": "arto · 264 pts · 125 comments"
+    "published": "2026-12-04T18:03:19",
+    "author": "speckx · 355 pts · 210 comments"
   },
   {
     "title": "Intellectual Debt After Generative AI",
@@ -132,7 +132,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-04T07:24:44",
-    "author": "theanonymousone · 476 pts · 343 comments"
+    "author": "theanonymousone · 575 pts · 390 comments"
+  },
+  {
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-04T17:56:12",
+    "author": "gnabgib · 249 pts · 73 comments"
   },
   {
     "title": "An OS with no threads: The Actor Model",
@@ -141,16 +150,25 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-04T09:34:13",
-    "author": "ingve · 295 pts · 141 comments"
+    "author": "ingve · 332 pts · 147 comments"
   },
   {
-    "title": "Got PQC?",
-    "url": "https://www.gotpqc.com",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-04T11:50:20",
-    "author": "owenthejumper · 300 pts · 157 comments"
+    "published": "2026-12-04T18:12:51",
+    "author": "abraham · 219 pts · 142 comments"
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-04T21:25:29",
+    "author": "arto · 420 pts · 185 comments"
   },
   {
     "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -159,43 +177,43 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-04T16:03:19",
-    "author": "deyvium · 218 pts · 104 comments"
+    "author": "deyvium · 286 pts · 134 comments"
   },
   {
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "source": "HackerNews",
+    "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+    "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-04T09:15:31",
-    "author": "hannob · 347 pts · 71 comments"
+    "region": "cn",
+    "published": "2026-12-05T11:09:13",
+    "author": "褚杏娟"
   },
   {
-    "title": "Avoiding embarrassment is getting expensive",
-    "url": "https://tornikeo.com/avoiding-embarrassment/",
-    "source": "HackerNews",
+    "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+    "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-04T07:29:18",
-    "author": "tornikeo · 446 pts · 250 comments"
+    "region": "cn",
+    "published": "2026-12-05T11:00:00",
+    "author": "Ritesh Modi"
   },
   {
-    "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-    "source": "HackerNews",
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-04T12:37:52",
-    "author": "DeepLogin · 659 pts · 256 comments"
+    "region": "cn",
+    "published": "2026-12-05T10:00:00",
+    "author": "AICon 全球人工智能开发与应用大会"
   },
   {
-    "title": "HN Jobs Trends",
-    "url": "https://hnjobs.mathieularose.com/",
-    "source": "HackerNews",
+    "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+    "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-04T15:57:57",
-    "author": "rzk · 303 pts · 169 comments"
+    "region": "cn",
+    "published": "2026-12-05T10:00:00",
+    "author": "作者：Daniel Dominguez"
   },
   {
     "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -252,40 +270,40 @@
     "author": "Renato Losio"
   },
   {
-    "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
-    "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-04T10:20:15",
-    "author": "高梦霞"
+    "published": "2026-12-05T05:16:43",
+    "author": "田, 晏林"
   },
   {
-    "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
-    "url": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+    "url": "https://www.qbitai.com/2026/12/515109.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-04T10:00:00",
-    "author": "AICon 全球人工智能开发与应用大会"
+    "published": "2026-12-05T02:55:22",
+    "author": "梦瑶"
   },
   {
-    "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
-    "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+    "url": "https://www.qbitai.com/2026/12/515055.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-04T09:30:07",
-    "author": "汪竹"
+    "published": "2026-12-04T10:29:44",
+    "author": "思邈"
   },
   {
-    "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-    "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "坏了，现在连OpenAI也融不到钱了。。。",
+    "url": "https://www.qbitai.com/2026/12/515022.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-03T21:47:44",
-    "author": "杨过"
+    "published": "2026-12-04T07:51:25",
+    "author": "程浅"
   },
   {
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -294,42 +312,6 @@
     "topic": "AI大事",
     "region": "cn",
     "published": "2026-12-04T06:37:47",
-    "author": "听雨"
-  },
-  {
-    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-    "url": "https://www.qbitai.com/2026/12/514978.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-04T06:30:35",
-    "author": "听雨"
-  },
-  {
-    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-    "url": "https://www.qbitai.com/2026/12/514926.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-04T03:57:24",
-    "author": "量子位的朋友们"
-  },
-  {
-    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-    "url": "https://www.qbitai.com/2026/12/514860.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-03T13:41:53",
-    "author": "听雨"
-  },
-  {
-    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-    "url": "https://www.qbitai.com/2026/12/514845.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-03T13:39:44",
     "author": "听雨"
   },
   {
@@ -477,6 +459,15 @@
     "author": ""
   },
   {
+    "title": "Quoting Lawrence Lessig",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "source": "Simon Willison",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-05T06:14:18",
+    "author": ""
+  },
+  {
     "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
     "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
     "source": "Simon Willison",
@@ -540,15 +531,6 @@
     "author": ""
   },
   {
-    "title": "Quoting Josh Dunsterville",
-    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-    "source": "Simon Willison",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-01T16:10:18",
-    "author": ""
-  },
-  {
     "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
     "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
     "source": "阮一峰周刊",
@@ -574,6 +556,24 @@
     "region": "cn",
     "published": "2026-11-20T00:07:30",
     "author": "阮一峰"
+  },
+  {
+    "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+    "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-05T04:00:48",
+    "author": "樊 尔"
+  },
+  {
+    "title": "用了 AI 之后，我变得不幸福了",
+    "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-05T02:03:35",
+    "author": "张子豪"
   },
   {
     "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -648,22 +648,13 @@
     "author": "陈世琛"
   },
   {
-    "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-    "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "source": "Latent Space",
     "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-03T08:05:08",
-    "author": "张子豪"
-  },
-  {
-    "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
-    "url": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-03T04:41:31",
-    "author": "张子豪"
+    "region": "intl",
+    "published": "2026-12-05T02:53:58",
+    "author": "swyx .ai"
   },
   {
     "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
@@ -709,15 +700,6 @@
     "region": "intl",
     "published": "2026-12-03T06:03:43",
     "author": "swyx .ai"
-  },
-  {
-    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-    "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-    "source": "Latent Space",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-03T02:15:24",
-    "author": "Latent.Space"
   },
   {
     "title": "Expanding AI access for California’s public servants",
@@ -1080,6 +1062,15 @@
     "author": "Ben Tossell"
   },
   {
+    "title": "印尼电力投资将超千亿美元 输电线路建设难点待破解",
+    "url": "https://www.caixin.com/2026-12-05/102512025.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-05T04:02:46",
+    "author": ""
+  },
+  {
     "title": "印尼主权基金正考虑发熊猫债吸引中国资本",
     "url": "https://finance.caixin.com/2026-12-05/102511966.html",
     "source": "财新网",
@@ -1104,24 +1095,6 @@
     "topic": "世界时事",
     "region": "cn",
     "published": "2026-12-05T00:22:11",
-    "author": ""
-  },
-  {
-    "title": "印尼国家经济委员会主席：印尼资源丰富 有较大经济发展潜力",
-    "url": "https://www.caixin.com/2026-12-04/102511911.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-04T13:57:40",
-    "author": ""
-  },
-  {
-    "title": "GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周",
-    "url": "https://www.caixin.com/2026-12-04/102511890.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-04T12:50:24",
     "author": ""
   },
   {
@@ -1215,31 +1188,31 @@
     "author": ""
   },
   {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-05T00:32:42",
+    "author": "maplet · 559 pts · 248 comments"
+  },
+  {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "url": "https://an.dywa.ng/ecc.html",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-04T16:00:11",
-    "author": "cbeuw · 759 pts · 541 comments"
+    "author": "cbeuw · 882 pts · 609 comments"
   },
   {
-    "title": "Claude still falls for old jailbreak exploits",
-    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-04T18:03:19",
-    "author": "speckx · 300 pts · 171 comments"
-  },
-  {
-    "title": "Into which trinitarian heresy hath ye fallen?",
-    "url": "https://blesswrong.com",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-04T17:48:54",
-    "author": "rachelshu · 355 pts · 261 comments"
+    "published": "2026-12-04T22:28:51",
+    "author": "lumpa · 250 pts · 101 comments"
   },
   {
     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -1248,25 +1221,25 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-04T15:44:29",
-    "author": "kls0e · 406 pts · 151 comments"
+    "author": "kls0e · 510 pts · 177 comments"
   },
   {
-    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-04T17:56:12",
-    "author": "gnabgib · 205 pts · 63 comments"
+    "published": "2026-12-04T17:48:54",
+    "author": "rachelshu · 477 pts · 352 comments"
   },
   {
-    "title": "I just heard from a reliable source that ECC P-256 was broken",
-    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-04T21:25:29",
-    "author": "arto · 265 pts · 125 comments"
+    "published": "2026-12-04T18:03:19",
+    "author": "speckx · 355 pts · 210 comments"
   },
   {
     "title": "Intellectual Debt After Generative AI",
@@ -1275,7 +1248,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-04T07:24:44",
-    "author": "theanonymousone · 476 pts · 343 comments"
+    "author": "theanonymousone · 575 pts · 390 comments"
+  },
+  {
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-04T17:56:12",
+    "author": "gnabgib · 249 pts · 73 comments"
   },
   {
     "title": "An OS with no threads: The Actor Model",
@@ -1284,16 +1266,25 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-04T09:34:13",
-    "author": "ingve · 295 pts · 141 comments"
+    "author": "ingve · 332 pts · 147 comments"
   },
   {
-    "title": "Got PQC?",
-    "url": "https://www.gotpqc.com",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-04T11:50:20",
-    "author": "owenthejumper · 300 pts · 157 comments"
+    "published": "2026-12-04T18:12:51",
+    "author": "abraham · 219 pts · 142 comments"
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-04T21:25:29",
+    "author": "arto · 420 pts · 185 comments"
   },
   {
     "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -1302,52 +1293,25 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-04T16:03:19",
-    "author": "deyvium · 219 pts · 104 comments"
+    "author": "deyvium · 286 pts · 134 comments"
   },
   {
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-04T09:15:31",
-    "author": "hannob · 347 pts · 71 comments"
-  },
-  {
-    "title": "Avoiding embarrassment is getting expensive",
-    "url": "https://tornikeo.com/avoiding-embarrassment/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-04T07:29:18",
-    "author": "tornikeo · 446 pts · 251 comments"
-  },
-  {
-    "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-04T12:37:52",
-    "author": "DeepLogin · 660 pts · 256 comments"
-  },
-  {
-    "title": "HN Jobs Trends",
-    "url": "https://hnjobs.mathieularose.com/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-04T15:57:57",
-    "author": "rzk · 303 pts · 170 comments"
-  },
-  {
-    "title": "huggingface/transformers 发布 Release v5.26.0",
-    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+    "title": "openai/openai-python 发布 v3.65.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026-12-04T02:09:29",
-    "author": "LysandreJik"
+    "published": "2026-12-05T04:19:10",
+    "author": "openai-sdks[bot]"
+  },
+  {
+    "title": "openai/openai-python 发布 v3.64.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-05T02:59:33",
+    "author": "openai-sdks[bot]"
   },
   {
     "title": "langchain-ai/langchain 发布 langchain==1.5.3.dev1",
@@ -1422,21 +1386,21 @@
     "author": "github-actions[bot]"
   },
   {
+    "title": "siyuan-note/siyuan 发布 v3.9.0-beta.7",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-beta.7",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-05T02:52:20",
+    "author": "github-actions[bot]"
+  },
+  {
     "title": "siyuan-note/siyuan 发布 v3.9.0-beta.6",
     "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-beta.6",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
     "published": "2026-12-04T16:04:22",
-    "author": "github-actions[bot]"
-  },
-  {
-    "title": "siyuan-note/siyuan 发布 v3.9.0-beta.5",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0-beta.5",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-04T06:59:59",
     "author": "github-actions[bot]"
   },
   {
@@ -1476,58 +1440,49 @@
     "author": "antas-marcin"
   },
   {
-    "title": "weaviate/weaviate 发布 v1.40.9 - Module BaseURL validation Fix, Reference handling related Fixes",
-    "url": "https://github.com/weaviate/weaviate/releases/tag/v1.40.9",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-04T08:10:21",
-    "author": "antas-marcin"
-  },
-  {
-    "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138618/",
-    "source": "PubMed",
-    "topic": "心理学",
-    "region": "intl",
-    "published": "2027",
-    "author": "Paul McConnell, Carolina Romero Soledad, Arash Afshari, Dana Baron Shahaf"
-  },
-  {
-    "title": "Establishing Consensus on the Optimal Applications of Exoskeleton-Assisted Walking in Clinical Practice: Delphi Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138614/",
+    "title": "Translation and cross-cultural adaptation of the Manchester-Oxford Foot Questionnaire (MOxFQ) into Danish.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139740/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Ronan Langan, Enda Whyte, Sinéad O'Keeffe, Siobhan O'Connor"
+    "author": "Peter Larsen, Heiður Harðardóttir, Andrew J T Stevenson, Mette S Studstrup"
   },
   {
-    "title": "The ADEPT (A Digitally Enabled Pharmacist) Service to Detect Medicine-Related Harms in Residential Aged Care: Pre-Post Feasibility Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138612/",
+    "title": "The London Declaration: high-quality perioperative care transforms lives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139672/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Monique S Boord, Peter Brown, Julian Soriano, Tahlia R Meola"
+    "author": "Michael P W Grocott, Joel Symons, David Story, Vanessa Beavis"
   },
   {
-    "title": "Implementation of Digital Medicines Optimization Interventions for Older Adults With Polypharmacy: Realist Synthesis of What Works, for Whom, and Under What Circumstances.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138607/",
+    "title": "Factors Associated With Caregiving Difficulty Among Primary Caregivers of Children With Retinoblastoma: A Cross-Sectional Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139660/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Arun Vamadevan, Fellisha Marwien, Isobel McMillan, Helen Hurst"
+    "author": "Wei Mi, Ye Hua, Peiquan Zhao, Ping Huang"
   },
   {
-    "title": "Postconcussion Return to Physical Activity for Children: A Scoping Review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138562/",
+    "title": "Implementation and practice matter: Examining a culturally sensitive SEL program in rural China.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139454/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Nikoleta Odorico, Lauren Wilcox, Heather A Shepherd, Alessia Capone"
+    "author": "Linyun Fu, Yibin Yang, Shu-Hsiang Wang, J Curtis McMillen"
+  },
+  {
+    "title": "Decision-making at the classwide level within MTSS: A simulation study examining the accuracy of intermittent math measurement.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139445/",
+    "source": "PubMed",
+    "topic": "心理学",
+    "region": "intl",
+    "published": "2026",
+    "author": "Alexandra L Payne, Benjamin G Solomon, Amanda M VanDerHeyden, Mariola Moeyaert"
   },
   {
     "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
@@ -1599,15 +1554,6 @@
     "topic": "供应链",
     "region": "intl",
     "published": "2026-11-26T06:08:25",
-    "author": ""
-  },
-  {
-    "title": "datasette-charts 0.2a1",
-    "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-    "source": "Simon Willison",
-    "topic": "供应链",
-    "region": "intl",
-    "published": "2026-11-24T06:07:19",
     "author": ""
   },
   {
