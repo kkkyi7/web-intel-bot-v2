@@ -1,291 +1,255 @@
 [
   {
-    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-    "url": "http://arxiv.org/abs/2612.19038v1",
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "url": "http://arxiv.org/abs/2612.22959v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:59:59",
-    "author": "Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai"
+    "published": "2026-12-14T18:59:36",
+    "author": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu, Yuzhang Shang"
   },
   {
-    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-    "url": "http://arxiv.org/abs/2612.19022v1",
+    "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+    "url": "http://arxiv.org/abs/2612.22954v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:57:36",
-    "author": "Guoyue Xu, Renzheng Zhang, Yuhan Liu, Sobin Alosious, Mengzhao Jia, Zehong Wang, Qian Ouyang, Yanfang Ye, Meng Jiang, Tengfei Luo"
+    "published": "2026-12-14T18:59:19",
+    "author": "Wenxuan Hu, Zhiguo Zeng"
   },
   {
-    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-    "url": "http://arxiv.org/abs/2612.19018v1",
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "url": "http://arxiv.org/abs/2612.22939v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:56:09",
-    "author": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar"
+    "published": "2026-12-14T18:57:58",
+    "author": "Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu, Dror Marcus, Shruthi Prabhakara, Avinatan Hassidim, Yossi Matias, Arman Cohan, Alon Jacovi, Mohit Agarwal"
   },
   {
-    "title": "The OpenPhysics Research Environment",
-    "url": "http://arxiv.org/abs/2612.18991v1",
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "url": "http://arxiv.org/abs/2612.22936v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:46:46",
-    "author": "Ruben Monten, Richard M. Myers"
+    "published": "2026-12-14T18:57:45",
+    "author": "Yuanzhe Ni, Zhangzheng Tu, Yao Mu"
   },
   {
-    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
-    "url": "http://arxiv.org/abs/2612.18973v1",
+    "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+    "url": "http://arxiv.org/abs/2612.22864v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:32:52",
-    "author": "Chang Meng, Xiangfei Hu, Yuyang Ye, Nirvana Meratnia"
+    "published": "2026-12-14T18:31:53",
+    "author": "Daniel C. Friedman, Eamon Duede"
   },
   {
-    "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
-    "url": "http://arxiv.org/abs/2612.18963v1",
+    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+    "url": "http://arxiv.org/abs/2612.22854v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:27:19",
-    "author": "Sanjay Raghavendra, Zefang Liu, Kushal Chawla, Sangwoo Cho, Shi-Xiong Zhang, Sambit Sahu"
+    "published": "2026-12-14T18:26:56",
+    "author": "Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang, Tianxiang Li, Chun Wang, Shengpeng Ji, Zhuan Zhou, Ke Lei, Zhou Zhao"
   },
   {
-    "title": "Text Preprocessing for Red Teaming of Large Language Models",
-    "url": "http://arxiv.org/abs/2612.18946v1",
+    "title": "Reins: Agentic Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.22840v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T18:14:38",
-    "author": "Erion Çano, Ivan Habernal"
+    "published": "2026-12-14T18:15:58",
+    "author": "Ellington Kirby, Elias Ramzi, Éloi Zablocki, Monika Wysoczanska, Amaia Cardiel, Andrei Bursuc, Alexandre Boulch"
   },
   {
-    "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
-    "url": "http://arxiv.org/abs/2612.18866v1",
+    "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
+    "url": "http://arxiv.org/abs/2612.22837v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T17:18:31",
-    "author": "Wenchao Du, Yiming Wei, Peisheng Xu, Junyi Wang, Manli Tao, Chaoyang Zhao, Jinqiao Wang"
+    "published": "2026-12-14T18:13:50",
+    "author": "Xiaobo Liu, Chongyu Wang"
   },
   {
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T19:02:44",
-    "author": "amima · 1030 pts · 964 comments"
+    "published": "2026-12-15T16:03:32",
+    "author": "edent · 1203 pts · 561 comments"
   },
   {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T12:40:17",
-    "author": "dares2573 · 1874 pts · 810 comments"
+    "published": "2026-12-15T15:26:14",
+    "author": "akapadia4 · 388 pts · 303 comments"
   },
   {
-    "title": "Gemini Agent",
-    "url": "https://gemini.google/overview/agent/",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T17:12:31",
-    "author": "asdfologist · 405 pts · 208 comments"
+    "published": "2026-12-15T11:35:41",
+    "author": "goatley · 459 pts · 307 comments"
   },
   {
-    "title": "No home",
-    "url": "https://ethanmarcotte.com/wrote/no-home/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T18:15:13",
-    "author": "mikhael · 318 pts · 121 comments"
-  },
-  {
-    "title": "I cut GTA Online loading times by 70% (2021)",
-    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T18:00:33",
-    "author": "ohy · 264 pts · 106 comments"
-  },
-  {
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T12:58:59",
-    "author": "Atreiden · 553 pts · 334 comments"
-  },
-  {
-    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T17:30:31",
-    "author": "bhrlady · 210 pts · 23 comments"
-  },
-  {
-    "title": "Permission received from Arm to keep running this site",
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T18:28:49",
-    "author": "tech234a · 680 pts · 80 comments"
-  },
-  {
-    "title": "Service Degradation on Microsoft 365",
-    "url": "https://status.cloud.microsoft/#2026-12-14",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T15:21:29",
-    "author": "rmedaer · 255 pts · 106 comments"
-  },
-  {
-    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T10:40:24",
-    "author": "paulgdp · 489 pts · 205 comments"
-  },
-  {
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "url": "https://news.ycombinator.com/item?id=50890747",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T14:50:12",
-    "author": "JacquesLRB · 518 pts · 644 comments"
-  },
-  {
-    "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
-    "url": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
+    "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+    "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T18:38:25",
+    "published": "2026-12-15T23:15:52",
     "author": "凌敏"
   },
   {
-    "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
-    "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+    "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+    "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T16:31:53",
-    "author": "杨过"
+    "published": "2026-12-15T20:30:22",
+    "author": "Akamai"
   },
   {
-    "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
-    "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+    "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+    "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T15:58:21",
-    "author": "凌敏,王一鹏"
+    "published": "2026-12-15T20:24:50",
+    "author": "李冬梅"
   },
   {
-    "title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
-    "url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article",
+    "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+    "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T15:21:14",
-    "author": "腾讯云数据库"
+    "published": "2026-12-15T19:54:54",
+    "author": "作者：Andrii Veremiienko"
   },
   {
-    "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
-    "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+    "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+    "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T15:00:00",
-    "author": "作者：Daniel Dominguez"
-  },
-  {
-    "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
-    "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T15:00:00",
+    "published": "2026-12-15T19:30:00",
     "author": "AICon 全球人工智能开发与应用大会"
   },
   {
-    "title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
-    "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
+    "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+    "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T12:00:00",
+    "published": "2026-12-15T19:20:00",
     "author": "AICon 全球人工智能开发与应用大会"
   },
   {
-    "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
-    "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+    "title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+    "url": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T11:32:10",
-    "author": "林绮蓓"
+    "published": "2026-12-15T18:58:12",
+    "author": "AICon 全球人工智能开发与应用大会"
   },
   {
-    "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-    "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+    "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+    "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T10:34:46",
-    "author": "蔡芳芳"
+    "published": "2026-12-15T18:14:53",
+    "author": "作者：李凯"
   },
   {
-    "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-    "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+    "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+    "url": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article",
     "source": "InfoQ 中文",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T10:27:39",
-    "author": "罗翀"
+    "published": "2026-12-15T15:48:48",
+    "author": "凌敏"
   },
   {
-    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-    "url": "https://www.qbitai.com/2026/12/517224.html",
+    "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+    "url": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T15:34:54",
+    "author": "亓隆基"
+  },
+  {
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+    "url": "https://www.qbitai.com/2026/12/517454.html",
     "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T07:38:20",
+    "published": "2026-12-15T13:06:02",
+    "author": "十三"
+  },
+  {
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T11:05:05",
+    "author": "田, 晏林"
+  },
+  {
+    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+    "url": "https://www.qbitai.com/2026/12/517336.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T08:30:13",
     "author": "量子位的朋友们"
   },
   {
-    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-    "url": "https://www.qbitai.com/2026/12/517110.html",
+    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+    "url": "https://www.qbitai.com/2026/12/517305.html",
     "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T06:40:07",
-    "author": "Jay"
+    "published": "2026-12-15T05:58:57",
+    "author": "量子位的朋友们"
   },
   {
-    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/517036.html",
+    "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+    "url": "https://www.qbitai.com/2026/12/517293.html",
     "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-14T04:51:49",
+    "published": "2026-12-15T04:17:01",
+    "author": "量子位的朋友们"
+  },
+  {
+    "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+    "url": "https://www.qbitai.com/2026/12/517263.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T01:58:15",
     "author": "梦瑶"
+  },
+  {
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "source": "GitHub Trending",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "",
+    "author": ""
   },
   {
     "title": "heygen-com/hyperframes",
@@ -297,17 +261,8 @@
     "author": ""
   },
   {
-    "title": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "source": "GitHub Trending",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "",
-    "author": ""
-  },
-  {
-    "title": "abhinavxd/libredesk",
-    "url": "https://github.com/abhinavxd/libredesk",
+    "title": "NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -324,24 +279,6 @@
     "author": ""
   },
   {
-    "title": "openai/skills",
-    "url": "https://github.com/openai/skills",
-    "source": "GitHub Trending",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "",
-    "author": ""
-  },
-  {
-    "title": "Alishahryar1/free-claude-code",
-    "url": "https://github.com/Alishahryar1/free-claude-code",
-    "source": "GitHub Trending",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "",
-    "author": ""
-  },
-  {
     "title": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "source": "GitHub Trending",
@@ -351,8 +288,8 @@
     "author": ""
   },
   {
-    "title": "AlexsJones/llmfit",
-    "url": "https://github.com/AlexsJones/llmfit",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -360,8 +297,8 @@
     "author": ""
   },
   {
-    "title": "KeygraphHQ/shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
+    "title": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -369,12 +306,66 @@
     "author": ""
   },
   {
-    "title": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
+    "title": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
     "published": "",
+    "author": ""
+  },
+  {
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "GitHub Trending",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "",
+    "author": ""
+  },
+  {
+    "title": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "source": "GitHub Trending",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "",
+    "author": ""
+  },
+  {
+    "title": "韩国全民 AI 服务启用第一天故障频发",
+    "url": "https://www.solidot.org/story?sid=86175",
+    "source": "Solidot",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T16:06:54",
+    "author": ""
+  },
+  {
+    "title": "针对微软 IIS 漏洞的攻击在扩大",
+    "url": "https://www.solidot.org/story?sid=86170",
+    "source": "Solidot",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T09:02:26",
+    "author": ""
+  },
+  {
+    "title": "AI 如何影响哈佛的 Math 55 课",
+    "url": "https://www.solidot.org/story?sid=86169",
+    "source": "Solidot",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T08:14:12",
+    "author": ""
+  },
+  {
+    "title": "维基媒体的硬件成本自 2025 年 12 月以来增至三倍",
+    "url": "https://www.solidot.org/story?sid=86166",
+    "source": "Solidot",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T07:09:55",
     "author": ""
   },
   {
@@ -423,30 +414,12 @@
     "author": ""
   },
   {
-    "title": "OpenAI 发布扩展黎曼猜想证明",
-    "url": "https://www.solidot.org/story?sid=86154",
-    "source": "Solidot",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "source": "Simon Willison",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-13T12:56:10",
-    "author": ""
-  },
-  {
-    "title": "德州拟建数据中心项目大部分未找到客户",
-    "url": "https://www.solidot.org/story?sid=86153",
-    "source": "Solidot",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-12T16:55:09",
-    "author": ""
-  },
-  {
-    "title": "捷克政府因网络攻击关闭 IT 系统",
-    "url": "https://www.solidot.org/story?sid=86151",
-    "source": "Solidot",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-12T16:07:24",
+    "published": "2026-12-15T15:58:40",
     "author": ""
   },
   {
@@ -513,15 +486,6 @@
     "author": ""
   },
   {
-    "title": "GPT-6.3 Astra",
-    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "source": "Simon Willison",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-11T22:30:41",
-    "author": ""
-  },
-  {
     "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
     "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
     "source": "阮一峰周刊",
@@ -549,6 +513,78 @@
     "author": "阮一峰"
   },
   {
+    "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+    "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T13:13:03",
+    "author": "张子豪"
+  },
+  {
+    "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+    "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T09:12:17",
+    "author": "方俊鸣"
+  },
+  {
+    "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+    "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T07:06:14",
+    "author": "山宗"
+  },
+  {
+    "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+    "url": "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T07:00:37",
+    "author": "郑廷旭"
+  },
+  {
+    "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+    "url": "https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T02:56:52",
+    "author": "彭海星"
+  },
+  {
+    "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+    "url": "https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T02:48:18",
+    "author": "彭海星"
+  },
+  {
+    "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+    "url": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T02:36:03",
+    "author": "彭海星"
+  },
+  {
+    "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+    "url": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-15T02:35:57",
+    "author": "郑廷旭"
+  },
+  {
     "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
     "url": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
     "source": "爱范儿",
@@ -567,76 +603,13 @@
     "author": "马扶摇"
   },
   {
-    "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
-    "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
+    "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "source": "Latent Space",
     "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-15T00:04:35",
-    "author": "郑廷旭"
-  },
-  {
-    "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
-    "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T22:52:57",
-    "author": "山宗"
-  },
-  {
-    "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
-    "url": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T14:11:49",
-    "author": "张子豪"
-  },
-  {
-    "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
-    "url": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T11:43:10",
-    "author": "张子豪"
-  },
-  {
-    "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
-    "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T09:49:48",
-    "author": "肖钦鹏"
-  },
-  {
-    "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
-    "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T09:30:36",
-    "author": "姚桐"
-  },
-  {
-    "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
-    "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T08:05:14",
-    "author": "山宗"
-  },
-  {
-    "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
-    "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-14T04:12:13",
-    "author": "山宗"
+    "region": "intl",
+    "published": "2026-12-15T07:03:53",
+    "author": "swyx .ai"
   },
   {
     "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -684,13 +657,40 @@
     "author": "swyx .ai"
   },
   {
-    "title": "[AINews] Nano Banana 3: Editability is All You Need",
-    "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-    "source": "Latent Space",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI Blog",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-09T12:07:44",
-    "author": "swyx .ai"
+    "published": "2026-12-15T18:00:00",
+    "author": ""
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI Blog",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T18:00:00",
+    "author": ""
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI Blog",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T08:00:00",
+    "author": ""
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI Blog",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T06:00:00",
+    "author": ""
   },
   {
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -729,40 +729,31 @@
     "author": ""
   },
   {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "source": "OpenAI Blog",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI Blog",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T00:00:00",
-    "author": ""
+    "published": "2026-12-15T18:00:00",
+    "author": "Anika Ahluwalia"
   },
   {
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "source": "OpenAI Blog",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "source": "Google AI Blog",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T19:00:00",
-    "author": ""
+    "published": "2026-12-15T15:00:00",
+    "author": "Juan Mateos-Garcia"
   },
   {
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI Blog",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "source": "Google AI Blog",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-11T00:00:00",
-    "author": ""
-  },
-  {
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "source": "OpenAI Blog",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-10T15:00:00",
-    "author": ""
+    "published": "2026-12-15T14:00:00",
+    "author": "Anu Madgavkar"
   },
   {
     "title": "New updates to SynthID Detector",
@@ -810,34 +801,61 @@
     "author": ""
   },
   {
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "source": "Google AI Blog",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "source": "TechCrunch AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-08T17:00:00",
-    "author": ""
+    "published": "2026-12-15T20:28:45",
+    "author": "Tim Fernholz"
   },
   {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "source": "Google AI Blog",
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "source": "TechCrunch AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-07T18:00:00",
-    "author": "Frank Guan"
+    "published": "2026-12-15T19:48:51",
+    "author": "Russell Brandom"
   },
   {
-    "title": "The latest AI news we announced in November 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "source": "Google AI Blog",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-03T17:00:00",
-    "author": "News from Google Team"
+    "published": "2026-12-15T15:11:14",
+    "author": "Rebecca Bellan"
   },
   {
-    "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T14:00:00",
+    "author": "Sarah Perez"
+  },
+  {
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T12:41:58",
+    "author": "Ivan Mehta"
+  },
+  {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "source": "TechCrunch AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T12:24:20",
+    "author": "Ivan Mehta"
+  },
+  {
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "source": "TechCrunch AI",
     "topic": "AI大事",
@@ -873,130 +891,85 @@
     "author": "Sarah Perez"
   },
   {
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T17:00:00",
-    "author": "Aditya Mehta"
-  },
-  {
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T17:00:00",
-    "author": "Ivan Mehta"
-  },
-  {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-13T21:51:05",
-    "author": "Anthony Ha"
-  },
-  {
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-13T19:33:17",
-    "author": "Anthony Ha"
-  },
-  {
-    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-13T16:00:00",
-    "author": "Amanda Silberling"
-  },
-  {
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "source": "TechCrunch AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-13T15:00:00",
-    "author": "Anthony Ha"
-  },
-  {
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T19:00:00",
+    "published": "2026-12-15T19:00:00",
     "author": "Emma Roth"
   },
   {
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "title": "Muse AI now has a Windows app",
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
     "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T18:32:19",
-    "author": "Jess Weatherbed"
-  },
-  {
-    "title": "Apple is delaying Siri Recap and Live Rewind",
-    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-    "source": "The Verge AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T18:16:12",
-    "author": "Victoria Song"
-  },
-  {
-    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-    "source": "The Verge AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T17:37:01",
-    "author": "Stevie Bonifield"
-  },
-  {
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "source": "The Verge AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-14T17:00:00",
+    "published": "2026-12-15T18:46:25",
     "author": "Jay Peters"
   },
   {
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
     "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T15:27:04",
+    "published": "2026-12-15T18:12:17",
+    "author": "Stevie Bonifield"
+  },
+  {
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "source": "The Verge AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T16:46:04",
+    "author": "Stevie Bonifield"
+  },
+  {
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "source": "The Verge AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T16:30:00",
     "author": "Emma Roth"
   },
   {
-    "title": "Stack Overflow’s boss insists it isn’t dying",
-    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "title": "Public’s new trading platform is built around AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
     "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-14T15:00:00",
-    "author": "Nilay Patel"
+    "published": "2026-12-15T16:03:16",
+    "author": "Emma Roth"
   },
   {
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
     "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-12T19:13:02",
-    "author": "Terrence O’Brien"
+    "published": "2026-12-15T12:00:00",
+    "author": "Charles Pulliam-Moore"
+  },
+  {
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "source": "The Verge AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T11:30:59",
+    "author": "Jess Weatherbed"
+  },
+  {
+    "title": "Computers and feet",
+    "url": "https://www.bensbites.com/p/computers-and-feet",
+    "source": "Ben's Bites",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-15T14:19:43",
+    "author": "Ben Tossell"
   },
   {
     "title": "AI debates debunked",
@@ -1044,102 +1017,57 @@
     "author": ""
   },
   {
-    "title": "Productiv-icky",
-    "url": "https://www.bensbites.com/p/productiv-icky",
-    "source": "Ben's Bites",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-11-17T14:14:18",
-    "author": "Ben Tossell"
-  },
-  {
-    "title": "迈阿密G20促成中美元首年内四度会面 特朗普郑重邀请习近平讲话",
-    "url": "https://international.caixin.com/2026-12-15/102515464.html",
+    "title": "利通电子董事长邵树伟辞职 此前被美方指控违反芯片出口管制",
+    "url": "https://www.caixin.com/2026-12-15/102515816.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T23:47:55",
+    "published": "2026-12-15T14:37:01",
     "author": ""
   },
   {
-    "title": "财经早知道｜证监会：加力发挥“国家队”稳市作用",
-    "url": "https://finance.caixin.com/2026-12-15/102515449.html",
+    "title": "以色列成立哈马斯袭击事件调查委员会 欲对内塔尼亚胡展开追责",
+    "url": "https://international.caixin.com/2026-12-15/102515806.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T22:56:56",
+    "published": "2026-12-15T13:22:10",
     "author": ""
   },
   {
-    "title": "习近平G20讲话：防范化解金融和新兴技术领域风险 让科技创新赋能千行百业",
-    "url": "https://international.caixin.com/2026-12-15/102515446.html",
+    "title": "中国商务部解除一德企业出口管制 涉及荷兰光刻机巨头供应链",
+    "url": "https://www.caixin.com/2026-12-15/102515759.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T22:49:17",
+    "published": "2026-12-15T10:30:58",
     "author": ""
   },
   {
-    "title": "受信用风险事件影响伴随结构性变化 11月社融同比少增8915亿元",
-    "url": "https://finance.caixin.com/2026-12-14/102515424.html",
+    "title": "专访法国外长巴罗：欧洲愿做中国可信赖的经济伙伴",
+    "url": "https://international.caixin.com/2026-12-15/102515756.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T14:34:00",
+    "published": "2026-12-15T10:30:42",
     "author": ""
   },
   {
-    "title": "记者手记｜土耳其里拉持续贬值 普通人怎样过日子？",
-    "url": "https://companies.caixin.com/2026-12-14/102515421.html",
+    "title": "美越贸易协定在G20峰会达成 86层河内特朗普大厦项目快速获批",
+    "url": "https://international.caixin.com/2026-12-15/102515740.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T14:24:41",
+    "published": "2026-12-15T09:57:18",
     "author": ""
   },
   {
-    "title": "彭博行业研究：2027年点心债市场将继续快速增长",
-    "url": "https://international.caixin.com/2026-12-14/102515417.html",
+    "title": "2027年原油价格如何演绎？对中国经济增长有何影响？",
+    "url": "https://opinion.caixin.com/2026-12-15/102515719.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T14:21:38",
-    "author": ""
-  },
-  {
-    "title": "黄峥拟减持拼多多 套现5.6亿元",
-    "url": "https://www.caixin.com/2026-12-14/102515406.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-14T14:03:11",
-    "author": ""
-  },
-  {
-    "title": "港交所明年3月推港币人民币期货 增离岸风险对冲工具",
-    "url": "https://finance.caixin.com/2026-12-14/102515393.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-14T13:10:06",
-    "author": ""
-  },
-  {
-    "title": "数字人民币身份DCID上线 身份证明“握在自己手里”",
-    "url": "https://finance.caixin.com/2026-12-14/102515387.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-14T12:50:59",
-    "author": ""
-  },
-  {
-    "title": "消费税改革落地 小汽车等征收环节后移至零售端",
-    "url": "https://economy.caixin.com/2026-12-14/102515383.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-14T12:42:18",
+    "published": "2026-12-15T08:25:03",
     "author": ""
   },
   {
@@ -1175,8 +1103,8 @@
     "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-11T11:50:59",
-    "author": "芮瑞"
+    "published": "2026-12-11T11:37:00",
+    "author": ""
   },
   {
     "title": "普京收到近270万个问题，俄罗斯人最关心什么？",
@@ -1197,21 +1125,39 @@
     "author": ""
   },
   {
-    "title": "内塔尼亚胡时代终结，埃森科特出任以色列总理",
-    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_11_911928_s.shtml",
-    "source": "观察者网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-10T22:58:00",
-    "author": ""
-  },
-  {
-    "title": "G20邁亞密峰會登場 習特今年四度碰面 貝安德首亮相",
-    "url": "https://www.bbc.com/zhongwen/articles/c6grev7jgpdko/trad?at_medium=RSS&at_campaign=rss",
+    "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
+    "url": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&at_campaign=rss",
     "source": "BBC 中文",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-14T18:17:17",
+    "published": "2026-12-15T15:02:48",
+    "author": ""
+  },
+  {
+    "title": "普京在G20發表演說後  特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+    "url": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-15T09:25:34",
+    "author": ""
+  },
+  {
+    "title": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
+    "url": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-15T07:49:24",
+    "author": ""
+  },
+  {
+    "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」  貝安德敦促他「立即停止殺戮」",
+    "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-15T04:27:03",
     "author": ""
   },
   {
@@ -1242,15 +1188,6 @@
     "author": ""
   },
   {
-    "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-    "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
-    "source": "BBC 中文",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-13T03:08:13",
-    "author": ""
-  },
-  {
     "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
     "url": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
     "source": "BBC 中文",
@@ -1269,112 +1206,31 @@
     "author": ""
   },
   {
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-14T19:02:44",
-    "author": "amima · 1031 pts · 965 comments"
+    "published": "2026-12-15T16:03:32",
+    "author": "edent · 1206 pts · 563 comments"
   },
   {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-14T12:40:17",
-    "author": "dares2573 · 1874 pts · 811 comments"
+    "published": "2026-12-15T15:26:14",
+    "author": "akapadia4 · 389 pts · 303 comments"
   },
   {
-    "title": "Gemini Agent",
-    "url": "https://gemini.google/overview/agent/",
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-14T17:12:31",
-    "author": "asdfologist · 405 pts · 208 comments"
-  },
-  {
-    "title": "No home",
-    "url": "https://ethanmarcotte.com/wrote/no-home/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T18:15:13",
-    "author": "mikhael · 318 pts · 121 comments"
-  },
-  {
-    "title": "I cut GTA Online loading times by 70% (2021)",
-    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T18:00:33",
-    "author": "ohy · 264 pts · 106 comments"
-  },
-  {
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T12:58:59",
-    "author": "Atreiden · 554 pts · 334 comments"
-  },
-  {
-    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T17:30:31",
-    "author": "bhrlady · 210 pts · 23 comments"
-  },
-  {
-    "title": "Permission received from Arm to keep running this site",
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T18:28:49",
-    "author": "tech234a · 682 pts · 80 comments"
-  },
-  {
-    "title": "Service Degradation on Microsoft 365",
-    "url": "https://status.cloud.microsoft/#2026-12-14",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T15:21:29",
-    "author": "rmedaer · 255 pts · 106 comments"
-  },
-  {
-    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T10:40:24",
-    "author": "paulgdp · 489 pts · 205 comments"
-  },
-  {
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "url": "https://news.ycombinator.com/item?id=50890747",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-14T14:50:12",
-    "author": "JacquesLRB · 519 pts · 644 comments"
-  },
-  {
-    "title": "anthropics/anthropic-sdk-python 发布 v2.21.0",
-    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-14T20:12:18",
-    "author": "anthropic-sdks-releaser[bot]"
+    "published": "2026-12-15T11:35:41",
+    "author": "goatley · 459 pts · 307 comments"
   },
   {
     "title": "openai/openai-python 发布 v3.69.1",
@@ -1383,15 +1239,6 @@
     "topic": "GitHub 动态",
     "region": "intl",
     "published": "2026-12-14T22:08:00",
-    "author": "openai-sdks[bot]"
-  },
-  {
-    "title": "openai/openai-python 发布 v3.69.0",
-    "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-14T15:30:50",
     "author": "openai-sdks[bot]"
   },
   {
@@ -1404,15 +1251,6 @@
     "author": "github-actions[bot]"
   },
   {
-    "title": "langchain-ai/langchain 发布 langchain-openai==1.8.10",
-    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-14T16:37:34",
-    "author": "github-actions[bot]"
-  },
-  {
     "title": "langchain-ai/langchain 发布 langchain-core==1.9.5",
     "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
     "source": "GitHubRelease",
@@ -1422,49 +1260,40 @@
     "author": "github-actions[bot]"
   },
   {
-    "title": "anthropics/claude-code 发布 v2.1.347",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "anthropics/claude-code 发布 v2.1.348",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026-12-14T19:55:28",
+    "published": "2026-12-15T20:07:02",
     "author": "claude-code-publisher[bot]"
   },
   {
-    "title": "logseq/logseq 发布 Desktop app Nightly Release 20261214",
-    "url": "https://github.com/logseq/logseq/releases/tag/nightly",
+    "title": "microsoft/vscode 发布 1.151",
+    "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026-12-14T15:33:54",
+    "published": "2026-12-15T13:29:50",
+    "author": "benibenj"
+  },
+  {
+    "title": "siyuan-note/siyuan 发布 v3.9.1-alpha.14",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-alpha.14",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-15T17:22:27",
     "author": "github-actions[bot]"
   },
   {
-    "title": "siyuan-note/siyuan 发布 v3.9.1-alpha.13",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-alpha.13",
+    "title": "vercel/next.js 发布 v16.6.0-canary.20",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026-12-14T16:52:40",
-    "author": "github-actions[bot]"
-  },
-  {
-    "title": "siyuan-note/siyuan 发布 v3.9.1-alpha.12",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-alpha.12",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-14T06:59:26",
-    "author": "github-actions[bot]"
-  },
-  {
-    "title": "siyuan-note/siyuan 发布 v3.9.1-alpha.11",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-alpha.11",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-14T05:08:51",
-    "author": "github-actions[bot]"
+    "published": "2026-12-15T12:23:22",
+    "author": "next-js-bot[bot]"
   },
   {
     "title": "vercel/next.js 发布 v16.6.0-canary.19",
@@ -1476,49 +1305,67 @@
     "author": "next-js-bot[bot]"
   },
   {
-    "title": "Clinically Driven Risk-estimation Nomogram to Prevent Skin Lesions in Patients Receiving Home Care: Filling a Critical Gap in Community Wound Management.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186217/",
-    "source": "PubMed",
-    "topic": "心理学",
+    "title": "qdrant/qdrant 发布 v1.20.4",
+    "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.4",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2026",
-    "author": "María Teresa García-Rodríguez, Ana Garrote-Recarey, Rocío Seijo-Bestilleiro, Vanesa Balboa-Barreiro"
+    "published": "2026-12-15T13:04:42",
+    "author": "timvisee"
   },
   {
-    "title": "From laboratory findings to clinical decisions: diagnostic interpretation and specialist communication.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186212/",
+    "title": "Beyond watching: humour-facilitated active mindfulness as a mode of ‎therapeutic engagement.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190652/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Eduard Konstantin Petershofen"
+    "author": "Mehdi Akbari, Mohammad Seydavi, Mark D Griffiths, Gordon J G Asmundson"
   },
   {
-    "title": "Community-Patient Digital Twin Framework for Oral Health Care: Prototype Development Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186189/",
+    "title": "Associations Between Depressive and Anxiety Symptoms With Hikikomori in Asian Psychiatric Patients Aged 50 Years and Older: Non-Linear Relationship Findings From the REAP-AD3.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190601/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
-    "published": "2026",
-    "author": "Yuchen Wang, Xinyue Ye, Liang Hong, Lily T Garcia"
+    "published": "2027",
+    "author": "Yong-Qiao Fang, Hui-Ying Fan, Yu-Cheng Wang, Yi-Ran Huang"
   },
   {
-    "title": "Association Between Breastfeeding Initiation and Postpartum Maternal Opioid Use Disorder and Infant Neurodevelopmental Outcomes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186184/",
+    "title": "Repeated low doses of Δ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190445/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Elisha M Wachman, Constance Guille, Martha M Werler, Sorraya Jaiprasert"
+    "author": "Lorena Galera-López, Victòria Salgado-Mendialdúa, Estefanía Moreno, Irene Manzanares-Sierra"
   },
   {
-    "title": "Patient Perspectives on Artificial Intelligence-Generated Summaries of Key Information from Prostate Cancer Treatment Consultations.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186180/",
+    "title": "Alcohol-Related Dementia Alone Versus Coexisting Dementia in Older Inpatients With Alcohol Use Disorder: A Descriptive Analysis of Clinical Characteristics and Discharge Outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190444/",
+    "source": "PubMed",
+    "topic": "心理学",
+    "region": "intl",
+    "published": "2027",
+    "author": "Chie Nitta, Nobuaki Morita"
+  },
+  {
+    "title": "Basic Daily-Living Health Needs Function as the Prerequisites for Cardiovascular Care: Perspectives of Patients and Health Care Providers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190425/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Ella Tetrault, Yixin Yang, Michael Luu, Graciela Gonzalez-Hernandez"
+    "author": "Mei Rosemary Fu, Dawn Wiest, Danielle Hodges, Rida Gharzeddine"
+  },
+  {
+    "title": "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people",
+    "url": "http://arxiv.org/abs/2612.22889v1",
+    "source": "arXiv",
+    "topic": "供应链",
+    "region": "intl",
+    "published": "2026-12-14T18:44:09",
+    "author": "Dan Cunha, Muhammad H. Zaman"
   },
   {
     "title": "Beyond Forecast Accuracy: Decision-Centric Evaluation of Chronos-2-Derived Probabilities for Day-Ahead Coincident-Peak Battery Planning",
@@ -1539,15 +1386,6 @@
     "author": "Adolfo Gonzalez, Victor Parada"
   },
   {
-    "title": "Retail Merchandise Planning using Reinforcement Learning",
-    "url": "http://arxiv.org/abs/2612.00913v1",
-    "source": "arXiv",
-    "topic": "供应链",
-    "region": "intl",
-    "published": "2026-12-01T04:21:20",
-    "author": "Ankur Verma, Namrata Gupta, Siddharth Shahi, Ankit Raj, Vasu Bhanderi, Vishnu Bhanderi, Ankit Solanki, Sharad LM"
-  },
-  {
     "title": "LLM UI Smells & How to Avoid Them",
     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
     "source": "Simon Willison",
@@ -1555,15 +1393,6 @@
     "region": "intl",
     "published": "2026-12-07T05:33:18",
     "author": ""
-  },
-  {
-    "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-    "url": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "供应链",
-    "region": "cn",
-    "published": "2026-12-12T01:00:13",
-    "author": "郑廷旭"
   },
   {
     "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
@@ -1590,15 +1419,6 @@
     "topic": "供应链",
     "region": "intl",
     "published": "2026-12-03T06:03:43",
-    "author": "swyx .ai"
-  },
-  {
-    "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-    "source": "Latent Space",
-    "topic": "供应链",
-    "region": "intl",
-    "published": "2026-12-02T00:02:51",
     "author": "swyx .ai"
   }
 ]
