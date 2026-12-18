@@ -1,75 +1,75 @@
 [
   {
-    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
-    "url": "http://arxiv.org/abs/2612.27206v1",
+    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+    "url": "http://arxiv.org/abs/2612.29448v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:55:19",
-    "author": "Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova, Daniil Baryshev, Maksim Petukhov, Boris Kovalenko, Vlas Zyrianov"
+    "published": "2026-12-17T18:59:58",
+    "author": "Connor Dunlop, Pinar Yanardag"
   },
   {
-    "title": "A Subexponential-Time Algorithm for the Traveling Salesperson Problem",
-    "url": "http://arxiv.org/abs/2612.27184v1",
+    "title": "Executable annotations of SAE features",
+    "url": "http://arxiv.org/abs/2612.29416v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:49:40",
-    "author": "Afrouz Jabal Ameli, Niklas Mohrin, Jesper Nederlof, Shengzhe Wang"
+    "published": "2026-12-17T18:56:59",
+    "author": "Aditya N. Singh"
   },
   {
-    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-    "url": "http://arxiv.org/abs/2612.27167v1",
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "url": "http://arxiv.org/abs/2612.29415v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:43:22",
-    "author": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, Junping Zhang, Min Zhang, Xipeng Qiu"
+    "published": "2026-12-17T18:56:48",
+    "author": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee"
   },
   {
-    "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-    "url": "http://arxiv.org/abs/2612.27149v1",
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "url": "http://arxiv.org/abs/2612.29410v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:34:52",
-    "author": "Jing Wang, Jie Shen, Amar Sra, Yiming Luo, Qiaomin Xie, Jeremy C. Weiss"
+    "published": "2026-12-17T18:55:38",
+    "author": "Arnav Mantro, Leslie Barrett"
   },
   {
-    "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
-    "url": "http://arxiv.org/abs/2612.27116v1",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "http://arxiv.org/abs/2612.29408v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:20:58",
-    "author": "Yupeng Qiu, Han Fang, Ee-Chien Chang"
+    "published": "2026-12-17T18:54:49",
+    "author": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani, Mazen Hany, Jaseel Muhammad, Fadillah Adamsyah Maani, Md Haider Zama, Bin Ren, Mubarak Shah, Ming-H"
   },
   {
-    "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
-    "url": "http://arxiv.org/abs/2612.27110v1",
+    "title": "Benchmarking Embodied Fluid Intelligence",
+    "url": "http://arxiv.org/abs/2612.29393v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:16:10",
-    "author": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk"
+    "published": "2026-12-17T18:51:00",
+    "author": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun"
   },
   {
-    "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-    "url": "http://arxiv.org/abs/2612.27098v1",
+    "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+    "url": "http://arxiv.org/abs/2612.29391v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:10:35",
-    "author": "Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang, Duyu Chen, Jiarui Lu, Yan Qin, Wenxuan Song, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaof"
+    "published": "2026-12-17T18:50:48",
+    "author": "Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli, Thomas Bikias"
   },
   {
-    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-    "url": "http://arxiv.org/abs/2612.27096v1",
+    "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+    "url": "http://arxiv.org/abs/2612.29390v1",
     "source": "arXiv",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-16T18:10:16",
-    "author": "Giovanni Dettori, Matteo Boffa, Danilo Giordano, Marco Mellia, Than Bui Minh, Dario Rossi"
+    "published": "2026-12-17T18:50:32",
+    "author": "Akshat Valse, Mahdi Samani, Ali Jannesari"
   },
   {
     "title": "Mistral 5 Nano and Flash",
@@ -78,7 +78,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-17T18:33:57",
-    "author": "terramex · 942 pts · 255 comments"
+    "author": "terramex · 1212 pts · 321 comments"
   },
   {
     "title": "Bill C-22's passage is a generational mistake",
@@ -87,16 +87,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-17T14:24:52",
-    "author": "laurex · 1257 pts · 352 comments"
+    "author": "laurex · 1424 pts · 395 comments"
   },
   {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-17T20:44:55",
-    "author": "mahmoudimus · 269 pts · 64 comments"
+    "published": "2026-12-17T06:42:36",
+    "author": "nreece · 219 pts · 94 comments"
   },
   {
     "title": "Goodbye Electron: Native desktop and web on Rune",
@@ -105,16 +105,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-17T15:01:06",
-    "author": "wondersky · 803 pts · 467 comments"
+    "author": "wondersky · 893 pts · 517 comments"
   },
   {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-17T17:43:42",
-    "author": "mkmk · 320 pts · 155 comments"
+    "published": "2026-12-17T20:44:55",
+    "author": "mahmoudimus · 338 pts · 100 comments"
   },
   {
     "title": "Internet Friends",
@@ -123,16 +123,25 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-16T18:53:47",
-    "author": "bergie · 1844 pts · 380 comments"
+    "author": "bergie · 2472 pts · 511 comments"
   },
   {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-17T17:05:34",
-    "author": "acossta · 483 pts · 282 comments"
+    "published": "2026-12-17T20:30:57",
+    "author": "toomuchtodo · 251 pts · 39 comments"
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-17T17:43:42",
+    "author": "mkmk · 423 pts · 209 comments"
   },
   {
     "title": "Unshredding the Epstein Files",
@@ -141,16 +150,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-17T04:44:07",
-    "author": "dvrp · 416 pts · 145 comments"
+    "author": "dvrp · 576 pts · 224 comments"
   },
   {
-    "title": "Google Search now forcing login after 30 results",
-    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-17T00:17:40",
-    "author": "ihuman · 363 pts · 213 comments"
+    "published": "2026-12-17T17:05:34",
+    "author": "acossta · 560 pts · 329 comments"
   },
   {
     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
@@ -159,34 +168,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-17T12:12:01",
-    "author": "hcaz · 269 pts · 279 comments"
-  },
-  {
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "url": "https://news.ycombinator.com/item?id=50936177",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-17T14:24:41",
-    "author": "natezwe · 627 pts · 235 comments"
-  },
-  {
-    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-17T14:22:02",
-    "author": "petecooper · 224 pts · 89 comments"
-  },
-  {
-    "title": "Reflections on xkcd's “Internet Friends”",
-    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-17T05:55:27",
-    "author": "standingpad · 428 pts · 302 comments"
+    "author": "hcaz · 332 pts · 352 comments"
   },
   {
     "title": "Own Your Phone",
@@ -195,7 +177,61 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-16T19:58:25",
-    "author": "todsacerdoti · 1741 pts · 506 comments"
+    "author": "todsacerdoti · 1790 pts · 512 comments"
+  },
+  {
+    "title": "Google Search now forcing login after 30 results",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-17T00:17:40",
+    "author": "ihuman · 457 pts · 257 comments"
+  },
+  {
+    "title": "Reflections on xkcd's “Internet Friends”",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-17T05:55:27",
+    "author": "standingpad · 511 pts · 351 comments"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-17T14:24:41",
+    "author": "natezwe · 683 pts · 268 comments"
+  },
+  {
+    "title": "Evolving a Coding Font for Astigmatism",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-16T21:03:11",
+    "author": "evakhoury · 219 pts · 57 comments"
+  },
+  {
+    "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+    "url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-18T14:31:16",
+    "author": "润竹"
+  },
+  {
+    "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+    "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-18T12:00:00",
+    "author": "Steef-Jan Wiggers"
   },
   {
     "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
@@ -268,24 +304,6 @@
     "region": "cn",
     "published": "2026-12-17T14:00:00",
     "author": "Sergio De Simone"
-  },
-  {
-    "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-    "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-17T13:00:00",
-    "author": "作者：Hien Luu"
-  },
-  {
-    "title": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
-    "url": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-17T12:39:44",
-    "author": "汪竹"
   },
   {
     "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
@@ -441,6 +459,15 @@
     "author": ""
   },
   {
+    "title": "男子从电竞酒店盗窃逾 70 根内存条",
+    "url": "https://www.solidot.org/story?sid=86200",
+    "source": "Solidot",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-18T05:54:23",
+    "author": ""
+  },
+  {
     "title": "Adobe 为其应用加入生成式 AI 关闭开关",
     "url": "https://www.solidot.org/story?sid=86197",
     "source": "Solidot",
@@ -567,6 +594,24 @@
     "author": "阮一峰"
   },
   {
+    "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+    "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-18T03:07:10",
+    "author": "郑廷旭"
+  },
+  {
+    "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+    "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-18T03:00:11",
+    "author": "单玉喆"
+  },
+  {
     "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
     "url": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
     "source": "爱范儿",
@@ -639,22 +684,13 @@
     "author": "彭海星"
   },
   {
-    "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
-    "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
+    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "url": "https://latent.space/p/ainews-claude-conjectures/",
+    "source": "Latent Space",
     "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-16T09:31:35",
-    "author": "山宗"
-  },
-  {
-    "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
-    "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-16T06:16:54",
-    "author": "张子豪"
+    "region": "intl",
+    "published": "2026-12-18T03:39:31",
+    "author": "swyx .ai"
   },
   {
     "title": "Top 5 AI Software Development Trends of 2026",
@@ -702,15 +738,6 @@
     "author": "swyx .ai"
   },
   {
-    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-    "url": "https://latent.space/p/harbor/",
-    "source": "Latent Space",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-15T21:51:03",
-    "author": "Latent.Space"
-  },
-  {
     "title": "Global post-election report",
     "url": "https://openai.com/index/global-post-election-report",
     "source": "OpenAI Blog",
@@ -738,8 +765,8 @@
     "author": ""
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI Blog",
     "topic": "AI大事",
     "region": "intl",
@@ -747,8 +774,8 @@
     "author": ""
   },
   {
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI Blog",
     "topic": "AI大事",
     "region": "intl",
@@ -855,6 +882,15 @@
     "author": "Evan Otero"
   },
   {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-18T01:32:25",
+    "author": "Connie Loizos"
+  },
+  {
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "source": "TechCrunch AI",
@@ -936,13 +972,13 @@
     "author": "Tim Fernholz"
   },
   {
-    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "source": "TechCrunch AI",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "source": "The Verge AI",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-17T17:00:00",
-    "author": "Ivan Mehta"
+    "published": "2026-12-18T02:01:55",
+    "author": "Justine Calma"
   },
   {
     "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -1008,15 +1044,6 @@
     "author": "Lauren Feiner"
   },
   {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "source": "The Verge AI",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-16T16:33:19",
-    "author": "Hayden Field"
-  },
-  {
     "title": "Computers and feet",
     "url": "https://www.bensbites.com/p/computers-and-feet",
     "source": "Ben's Bites",
@@ -1071,66 +1098,93 @@
     "author": ""
   },
   {
-    "title": "T早报｜欧盟因“成瘾性”对TikTok罚款19亿欧元；快手涉“幽灵外卖”被罚超4亿元；美股三大指数集体大涨英伟达涨11.75%",
-    "url": "https://www.caixin.com/2026-12-18/102516642.html",
+    "title": "【华尔街原声】美光预计未来两年存储芯片供应将进一步趋紧",
+    "url": "https://database.caixin.com/2026-12-18/102516778.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-18T00:24:58",
+    "published": "2026-12-18T06:47:20",
     "author": ""
   },
   {
-    "title": "百济神州总裁减持计划引关注 近期股价涨至新高",
-    "url": "https://www.caixin.com/2026-12-18/102516635.html",
+    "title": "【华尔街原声】美国拟立法要求AI开发商承担网络攻击赔偿责任",
+    "url": "https://database.caixin.com/2026-12-18/102516776.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T23:22:18",
+    "published": "2026-12-18T06:37:26",
     "author": ""
   },
   {
-    "title": "财经早知道｜国务院挂牌督办哈尔滨屠宰销售濒死猪肉事件",
-    "url": "https://finance.caixin.com/2026-12-18/102516629.html",
+    "title": "全球再通胀浪潮下的中国价格“剪刀差”",
+    "url": "https://opinion.caixin.com/2026-12-18/102516770.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T22:53:21",
+    "published": "2026-12-18T05:59:47",
     "author": ""
   },
   {
-    "title": "欧盟因“成瘾性”对TikTok罚款19亿欧元 TikTok将上诉",
-    "url": "https://www.caixin.com/2026-12-17/102516597.html",
+    "title": "年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
+    "url": "https://international.caixin.com/2026-12-18/102516748.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T12:31:44",
+    "published": "2026-12-18T05:09:14",
     "author": ""
   },
   {
-    "title": "联合国秘书长选举第11轮投票仍未果 或推举临时领导人",
-    "url": "https://international.caixin.com/2026-12-17/102516583.html",
+    "title": "特朗普回顾G20中美互动 指若要打造“AI护栏”两国需要同步",
+    "url": "https://international.caixin.com/2026-12-18/102516726.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T11:37:06",
+    "published": "2026-12-18T04:17:17",
     "author": ""
   },
   {
-    "title": "火线评论｜充电宝争议的教训：多沟通可少打“补丁”",
-    "url": "https://opinion.caixin.com/2026-12-17/102516578.html",
+    "title": "金融市场里的语言时差｜奇行怪记",
+    "url": "https://opinion.caixin.com/2026-12-18/102516702.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T11:23:54",
+    "published": "2026-12-18T02:57:59",
     "author": ""
   },
   {
-    "title": "受贿超3000万元、将盈利业务交由朋友经营 五粮液原董事长李曙光一审获刑14年",
-    "url": "https://www.caixin.com/2026-12-17/102516566.html",
+    "title": "【市场动态】美国商务部长卢特尼克称英伟达若客户审查不力或面临巨额罚款",
+    "url": "https://database.caixin.com/2026-12-18/102516699.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T10:28:31",
+    "published": "2026-12-18T02:43:48",
+    "author": ""
+  },
+  {
+    "title": "国内核电低碳价值获认可 零碳电力证书将于2027年首发",
+    "url": "https://www.caixin.com/2026-12-18/102516688.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-18T02:25:19",
+    "author": ""
+  },
+  {
+    "title": "全球天然气投资创十年新高，警惕长期风险",
+    "url": "https://opinion.caixin.com/2026-12-18/102516684.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-18T01:59:59",
+    "author": ""
+  },
+  {
+    "title": "跨境电商全球监管收紧与竞争加剧 亚马逊如何解局？",
+    "url": "https://www.caixin.com/2026-12-18/102516678.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-18T01:42:39",
     "author": ""
   },
   {
@@ -1139,8 +1193,8 @@
     "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-17T12:53:35",
-    "author": "郭光昊"
+    "published": "2026-12-17T12:33:00",
+    "author": ""
   },
   {
     "title": "对话管涛：AI投资热潮与美联储加息，谁会先踩刹车？",
@@ -1166,8 +1220,8 @@
     "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-16T09:42:00",
-    "author": ""
+    "published": "2026-12-16T10:05:26",
+    "author": "于文凯"
   },
   {
     "title": "美俄土这个大难题，如今要靠印尼来解？",
@@ -1257,7 +1311,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-17T18:33:57",
-    "author": "terramex · 944 pts · 257 comments"
+    "author": "terramex · 1212 pts · 322 comments"
   },
   {
     "title": "Bill C-22's passage is a generational mistake",
@@ -1266,16 +1320,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-17T14:24:52",
-    "author": "laurex · 1258 pts · 353 comments"
+    "author": "laurex · 1424 pts · 395 comments"
   },
   {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-17T20:44:55",
-    "author": "mahmoudimus · 271 pts · 64 comments"
+    "published": "2026-12-17T06:42:36",
+    "author": "nreece · 219 pts · 94 comments"
   },
   {
     "title": "Goodbye Electron: Native desktop and web on Rune",
@@ -1284,16 +1338,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-17T15:01:06",
-    "author": "wondersky · 804 pts · 467 comments"
+    "author": "wondersky · 894 pts · 517 comments"
   },
   {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-17T17:43:42",
-    "author": "mkmk · 321 pts · 155 comments"
+    "published": "2026-12-17T20:44:55",
+    "author": "mahmoudimus · 338 pts · 100 comments"
   },
   {
     "title": "Internet Friends",
@@ -1302,16 +1356,25 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-16T18:53:47",
-    "author": "bergie · 1846 pts · 380 comments"
+    "author": "bergie · 2472 pts · 511 comments"
   },
   {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-17T17:05:34",
-    "author": "acossta · 485 pts · 282 comments"
+    "published": "2026-12-17T20:30:57",
+    "author": "toomuchtodo · 251 pts · 39 comments"
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-17T17:43:42",
+    "author": "mkmk · 423 pts · 209 comments"
   },
   {
     "title": "Unshredding the Epstein Files",
@@ -1320,16 +1383,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-17T04:44:07",
-    "author": "dvrp · 417 pts · 145 comments"
+    "author": "dvrp · 576 pts · 224 comments"
   },
   {
-    "title": "Google Search now forcing login after 30 results",
-    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-17T00:17:40",
-    "author": "ihuman · 364 pts · 213 comments"
+    "published": "2026-12-17T17:05:34",
+    "author": "acossta · 560 pts · 329 comments"
   },
   {
     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
@@ -1338,34 +1401,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-17T12:12:01",
-    "author": "hcaz · 270 pts · 279 comments"
-  },
-  {
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "url": "https://news.ycombinator.com/item?id=50936177",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-17T14:24:41",
-    "author": "natezwe · 628 pts · 237 comments"
-  },
-  {
-    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-17T14:22:02",
-    "author": "petecooper · 225 pts · 89 comments"
-  },
-  {
-    "title": "Reflections on xkcd's “Internet Friends”",
-    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-17T05:55:27",
-    "author": "standingpad · 428 pts · 302 comments"
+    "author": "hcaz · 332 pts · 353 comments"
   },
   {
     "title": "Own Your Phone",
@@ -1374,7 +1410,52 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-16T19:58:25",
-    "author": "todsacerdoti · 1741 pts · 506 comments"
+    "author": "todsacerdoti · 1790 pts · 512 comments"
+  },
+  {
+    "title": "Google Search now forcing login after 30 results",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-17T00:17:40",
+    "author": "ihuman · 457 pts · 258 comments"
+  },
+  {
+    "title": "Reflections on xkcd's “Internet Friends”",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-17T05:55:27",
+    "author": "standingpad · 511 pts · 351 comments"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-17T14:24:41",
+    "author": "natezwe · 683 pts · 268 comments"
+  },
+  {
+    "title": "Evolving a Coding Font for Astigmatism",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-16T21:03:11",
+    "author": "evakhoury · 219 pts · 57 comments"
+  },
+  {
+    "title": "openai/openai-python 发布 v3.73.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-18T03:37:56",
+    "author": "openai-sdks[bot]"
   },
   {
     "title": "langchain-ai/langchain 发布 langchain-openai==1.8.11",
@@ -1422,15 +1503,6 @@
     "author": "github-actions[bot]"
   },
   {
-    "title": "siyuan-note/siyuan 发布 v3.9.1-beta.2",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-beta.2",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-17T05:20:15",
-    "author": "github-actions[bot]"
-  },
-  {
     "title": "vercel/next.js 发布 v16.6.0-canary.25",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
     "source": "GitHubRelease",
@@ -1449,49 +1521,49 @@
     "author": "sokra"
   },
   {
-    "title": "Engagement Strategies in Virtual Group Cognitive Stimulation Therapy: A Thematic Analysis of Video Observations and Interviews With People With Dementia, Family Caregivers, and Group Facilitators.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204867/",
+    "title": "The assessment of a patient's capacity to make an informed decision: A viewpoint for psychiatry trainees.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206364/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Jacky C P Choy, Maggie K Y Yeung, Maggie S L Ma, Gary Cheung"
+    "author": "Victoria Astill-Torchia, David Burke"
   },
   {
-    "title": "The Relationship Between Opponent Decision-Making and Technical Behavior Under Numerical Superiority in Youth Soccer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204808/",
+    "title": "Predicting Romantic Choice from Multimodal Signals in Naturalistic Speed Dating.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206340/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Victor Reis Machado, Israel Teoldo"
+    "author": "Nuo Xu, Di Yuan, Yangzhuo Li, Xianchun Li"
   },
   {
-    "title": "Evaluation of Large Language Model Performance in China's Stomatology Attending Physician Qualification Examination: Cross-Sectional Comparative Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204779/",
+    "title": "Access to Long-Acting Reversible Contraceptive Removal Services Among Postpartum Individuals in Rhode Island.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206282/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Weibin Shen, Bin Wang, Teng Zhang, Yucheng Guo"
+    "author": "Maria Steenland, Adam K Lewkowitz, Liana Lum, Eleanor Brakewood"
   },
   {
-    "title": "Rethinking AI's Role in Mental Health Help-Seeking.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204764/",
+    "title": "Quality of life in hospitalized patients receiving palliative care: Do current tools cover all their needs?",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206260/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Claudette Pretorius, David Coyle"
+    "author": "Ivis Vinicius de Oliveira Martins, Igor Massocatto Marques, Felipe Augusto Trinca Alves da Silva, Maria Eduarda Marques Trinca"
   },
   {
-    "title": "Insights Into AI in Medical Education and Future Practice Among Saudi Medical Students: Cross-Sectional Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204736/",
+    "title": "[Risk of drug-drug interactions between anticancer treatments and complementary therapies].",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206193/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Ghalia Mahfod Aldoseri, Mobarak Mahfod Aldoseri, Ghanem Mahfod Aldoseri, Abdullah Faisal Albukhari"
+    "author": "Alexis Le Tohic, Paul Matte, Romain Cohen"
   },
   {
     "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
@@ -1510,15 +1582,6 @@
     "region": "intl",
     "published": "2026-12-14T18:44:09",
     "author": "Dan Cunha, Muhammad H. Zaman"
-  },
-  {
-    "title": "Beyond Forecast Accuracy: Decision-Centric Evaluation of Chronos-2-Derived Probabilities for Day-Ahead Coincident-Peak Battery Planning",
-    "url": "http://arxiv.org/abs/2612.06888v1",
-    "source": "arXiv",
-    "topic": "供应链",
-    "region": "intl",
-    "published": "2026-12-04T05:17:24",
-    "author": "Daisuke Kodaira"
   },
   {
     "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
