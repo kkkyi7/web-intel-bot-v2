@@ -1,12 +1,84 @@
 [
   {
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "http://arxiv.org/abs/2612.37731v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:56:53",
+    "author": "Zhiyang Chen, Fan Long, Zhendong Su"
+  },
+  {
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "url": "http://arxiv.org/abs/2612.37726v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:55:53",
+    "author": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna"
+  },
+  {
+    "title": "Frontier Models are Strong Closed-Loop Drivers",
+    "url": "http://arxiv.org/abs/2612.37685v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:39:32",
+    "author": "Liangyu Zhong, Joachim Sicking, Yi Wang, Fabian Hueger, Hanno Gottschalk"
+  },
+  {
+    "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "url": "http://arxiv.org/abs/2612.37656v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:24:47",
+    "author": "Dylan Bouchard, Huiwen Hu"
+  },
+  {
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "url": "http://arxiv.org/abs/2612.37651v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:21:19",
+    "author": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou, Ismini Lourentzou, Lingming Zhang, Gang Wang"
+  },
+  {
+    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "url": "http://arxiv.org/abs/2612.37647v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:20:12",
+    "author": "Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari, Bettina Berendt, Kirsten Morehouse"
+  },
+  {
+    "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+    "url": "http://arxiv.org/abs/2612.37636v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:15:31",
+    "author": "Wenhao Zhang, Zhongliang Zhou, Yi Ping, Shiyuan Zhang, Pinqiao Wang, Lehan Yang, Tianlong Wang, Yiqing Yang, Daiqing Qi, John Kang, Sheng Li"
+  },
+  {
+    "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+    "url": "http://arxiv.org/abs/2612.37633v1",
+    "source": "arXiv",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T18:13:47",
+    "author": "Yaroslav Rogoza"
+  },
+  {
     "title": "Starship Caught",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T19:46:26",
-    "author": "iamronaldo · 978 pts · 552 comments"
+    "author": "iamronaldo · 1381 pts · 737 comments"
   },
   {
     "title": "Tell HN: Upvote interesting stories on /newest",
@@ -15,7 +87,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T16:16:01",
-    "author": "surprisetalk · 452 pts · 53 comments"
+    "author": "surprisetalk · 729 pts · 81 comments"
   },
   {
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -24,16 +96,34 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T15:58:09",
-    "author": "notfried · 1288 pts · 260 comments"
+    "author": "notfried · 1455 pts · 298 comments"
   },
   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "title": "Verified ZDR",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T20:33:31",
-    "author": "Seattle3503 · 332 pts · 150 comments"
+    "author": "Seattle3503 · 450 pts · 201 comments"
+  },
+  {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-23T00:28:03",
+    "author": "brushfoot · 412 pts · 47 comments"
+  },
+  {
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-22T22:02:33",
+    "author": "perks_12 · 270 pts · 59 comments"
   },
   {
     "title": "New York governor vetoes threat to the open web",
@@ -42,16 +132,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-21T22:11:36",
-    "author": "hn_acker · 285 pts · 66 comments"
+    "author": "hn_acker · 420 pts · 103 comments"
   },
   {
-    "title": "The Blood programming language",
-    "url": "https://github.com/anomalyco/blood",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-22T20:37:35",
-    "author": "closetheloopdev · 310 pts · 154 comments"
+    "published": "2026-12-23T01:42:43",
+    "author": "iamronaldo · 560 pts · 141 comments"
   },
   {
     "title": "Google got Gemini back to the frontier",
@@ -60,16 +150,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T19:47:35",
-    "author": "xnx · 238 pts · 90 comments"
-  },
-  {
-    "title": "Linux on Apple Silicon M1-M6",
-    "url": "https://aurorasilicon.org/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-22T13:38:26",
-    "author": "jgoyvaerts · 749 pts · 630 comments"
+    "author": "xnx · 382 pts · 175 comments"
   },
   {
     "title": "Ask HN: Best book you read in 2026?",
@@ -78,25 +159,61 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-22T15:24:53",
-    "author": "Insanity · 207 pts · 328 comments"
+    "author": "Insanity · 349 pts · 480 comments"
   },
   {
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "url": "https://www.intechopen.com/chapters/1241764",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2026-12-22T14:08:25",
-    "author": "Topfi · 489 pts · 164 comments"
+    "published": "2026-12-22T20:37:35",
+    "author": "closetheloopdev · 448 pts · 228 comments"
   },
   {
-    "title": "Bosch launches official heat pump APIs for local and remote access",
-    "url": "https://developer.bosch-homecomfortgroup.com/",
-    "source": "HackerNews",
+    "title": "企业 AI 落地的分水岭，藏在第一个业务问题里 ｜ 技术趋势",
+    "url": "https://www.infoq.cn/article/fEHKrvgX8KapyASUba6D?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
     "topic": "AI大事",
-    "region": "intl",
-    "published": "2026-12-22T11:36:06",
-    "author": "n03dic0de3 · 468 pts · 245 comments"
+    "region": "cn",
+    "published": "2026-12-23T14:27:37",
+    "author": "Anestis Pontikakis"
+  },
+  {
+    "title": "AI 时代，中国高校将走出怎样一代创业者？",
+    "url": "https://www.infoq.cn/article/gjxN60jsgZUrVkHffFUB?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T14:19:14",
+    "author": "陈姚戈"
+  },
+  {
+    "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
+    "url": "https://www.infoq.cn/article/INArW2rW1RWsE5JAmUQX?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T13:00:00",
+    "author": "作者： Akshar Prabhu Desai"
+  },
+  {
+    "title": "Uber 如何验证智能体技能能否提升效果",
+    "url": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T11:00:00",
+    "author": "Eran Stiller"
+  },
+  {
+    "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+    "url": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T10:00:00",
+    "author": "作者：Almir Vuk"
   },
   {
     "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
@@ -144,49 +261,40 @@
     "author": "茹月"
   },
   {
-    "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-    "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-22T11:00:00",
-    "author": "作者：Robert Krzaczyński"
+    "published": "2026-12-23T06:35:16",
+    "author": "思邈"
   },
   {
-    "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-    "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "url": "https://www.qbitai.com/2026/12/519021.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-22T10:02:36",
-    "author": "林绮蓓"
+    "published": "2026-12-23T05:52:33",
+    "author": "程浅"
   },
   {
-    "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
-    "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "url": "https://www.qbitai.com/2026/12/518952.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-21T17:42:01",
-    "author": "Tina"
+    "published": "2026-12-23T05:21:23",
+    "author": "思邈"
   },
   {
-    "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
-    "url": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-21T17:31:06",
-    "author": "Tina"
-  },
-  {
-    "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
-    "url": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-21T17:19:03",
-    "author": "Tina"
+    "published": "2026-12-23T04:53:46",
+    "author": "量子位的朋友们"
   },
   {
     "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -207,35 +315,8 @@
     "author": "衡宇"
   },
   {
-    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-    "url": "https://www.qbitai.com/2026/12/518786.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-22T06:31:15",
-    "author": "思邈"
-  },
-  {
-    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-    "url": "https://www.qbitai.com/2026/12/518752.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-22T05:18:11",
-    "author": "一水"
-  },
-  {
-    "title": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "source": "GitHub Trending",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "",
-    "author": ""
-  },
-  {
-    "title": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
+    "title": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -252,8 +333,8 @@
     "author": ""
   },
   {
-    "title": "openhackai/OpenHack",
-    "url": "https://github.com/openhackai/OpenHack",
+    "title": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -261,8 +342,8 @@
     "author": ""
   },
   {
-    "title": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/VoiceStudio",
+    "title": "google/skills",
+    "url": "https://github.com/google/skills",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -270,8 +351,8 @@
     "author": ""
   },
   {
-    "title": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
+    "title": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -297,8 +378,8 @@
     "author": ""
   },
   {
-    "title": "scenario-labs/skills",
-    "url": "https://github.com/scenario-labs/skills",
+    "title": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -306,8 +387,17 @@
     "author": ""
   },
   {
-    "title": "affaan-m/ECC",
-    "url": "https://github.com/affaan-m/ECC",
+    "title": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "source": "GitHub Trending",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "",
+    "author": ""
+  },
+  {
+    "title": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
     "source": "GitHub Trending",
     "topic": "AI大事",
     "region": "intl",
@@ -504,6 +594,33 @@
     "author": "阮一峰"
   },
   {
+    "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
+    "url": "https://www.ifanr.com/1703952?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T04:18:58",
+    "author": "彭海星"
+  },
+  {
+    "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+    "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T02:20:49",
+    "author": "方俊鸣"
+  },
+  {
+    "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+    "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2026-12-23T01:31:55",
+    "author": "陈世琛"
+  },
+  {
     "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
     "url": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign",
     "source": "爱范儿",
@@ -565,33 +682,6 @@
     "region": "cn",
     "published": "2026-12-22T03:32:24",
     "author": "姚桐"
-  },
-  {
-    "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-    "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-22T00:27:16",
-    "author": "山宗"
-  },
-  {
-    "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-    "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-22T00:20:46",
-    "author": "山宗"
-  },
-  {
-    "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-    "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-22T00:12:36",
-    "author": "郑廷旭"
   },
   {
     "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -954,6 +1044,60 @@
     "author": "Jess Weatherbed"
   },
   {
+    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-12-07T14:02:45",
+    "author": "Jack Clark"
+  },
+  {
+    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-30T13:31:36",
+    "author": "Jack Clark"
+  },
+  {
+    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+    "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-23T14:11:17",
+    "author": "Jack Clark"
+  },
+  {
+    "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+    "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-16T14:01:15",
+    "author": "Jack Clark"
+  },
+  {
+    "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+    "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-09T13:31:34",
+    "author": "Jack Clark"
+  },
+  {
+    "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+    "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+    "source": "Import AI",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2026-11-02T14:30:54",
+    "author": "Jack Clark"
+  },
+  {
     "title": "Computers and feet",
     "url": "https://www.bensbites.com/p/computers-and-feet",
     "source": "Ben's Bites",
@@ -1008,75 +1152,93 @@
     "author": ""
   },
   {
-    "title": "T早报｜黄仁勋已制定应急继任计划；商务部回应美国出口管制新法案；京东拟注资追觅纾困",
-    "url": "https://www.caixin.com/2026-12-23/102517998.html",
+    "title": "降准降息的几种可能形式",
+    "url": "https://opinion.caixin.com/2026-12-23/102518164.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-23T01:00:36",
+    "published": "2026-12-23T06:36:45",
     "author": ""
   },
   {
-    "title": "财经早知道｜国家发改委：鼓励民营企业参与国家重大项目建设",
-    "url": "https://finance.caixin.com/2026-12-23/102517971.html",
+    "title": "火线评论｜【回眸与展望】全球燃战火 中美寻转圜",
+    "url": "https://opinion.caixin.com/2026-12-23/102518127.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T22:45:01",
+    "published": "2026-12-23T06:00:00",
     "author": ""
   },
   {
-    "title": "OpenAI推出新模型GPT-Ada 芯片设计及科学研究能力提升",
-    "url": "https://www.caixin.com/2026-12-22/102517938.html",
+    "title": "超强厄尔尼诺的宏观“预警”",
+    "url": "https://opinion.caixin.com/2026-12-23/102518150.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T14:42:45",
+    "published": "2026-12-23T04:31:24",
     "author": ""
   },
   {
-    "title": "Kimi发布首个Flash模型 较旗舰模型价格下降超85%",
-    "url": "https://www.caixin.com/2026-12-22/102517901.html",
+    "title": "【商圈】杨龚轶凡：海归AI芯片领军人与16倍妖股背后的资本局",
+    "url": "https://database.caixin.com/2026-12-23/102518149.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T11:52:36",
+    "published": "2026-12-23T04:15:20",
     "author": ""
   },
   {
-    "title": "黄金：财富之镜",
-    "url": "https://opinion.caixin.com/2026-12-22/102517882.html",
+    "title": "什川古梨园：黄河峡谷的满园春色与地域风情｜黄河两岸⑰",
+    "url": "https://mini.caixin.com/2026-12-23/102518147.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T09:58:51",
+    "published": "2026-12-23T04:05:08",
     "author": ""
   },
   {
-    "title": "中国工程机械出口额再创新高 龙头企业加快海外制造布局",
-    "url": "https://www.caixin.com/2026-12-22/102517844.html",
+    "title": "能源内参｜《电力法》30年来首次大修 推动建设新型电力系统；中国工程机械出口额再创新高 龙头企业加快海外制造布局",
+    "url": "https://www.caixin.com/2026-12-23/102518136.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T09:36:28",
+    "published": "2026-12-23T03:32:10",
     "author": ""
   },
   {
-    "title": "连载｜缅北“民地武”的来时路①：从军区到特区武装",
-    "url": "https://china.caixin.com/2026-12-22/102517766.html",
+    "title": "2027年美元展望：加息结束未必是美元拐点",
+    "url": "https://opinion.caixin.com/2026-12-23/102518099.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T09:30:00",
+    "published": "2026-12-23T02:23:15",
     "author": ""
   },
   {
-    "title": "分析｜美国国会通过出口管制新法案拟进一步限制对华光刻机出口",
-    "url": "https://www.caixin.com/2026-12-22/102517834.html",
+    "title": "【交易簿】光互连热潮褪去？ 迈威尔并购遇冷与AI泡沫之问",
+    "url": "https://database.caixin.com/2026-12-23/102518060.html",
     "source": "财新网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T09:21:20",
+    "published": "2026-12-23T02:06:42",
+    "author": ""
+  },
+  {
+    "title": "面对面｜白重恩：借鉴90年代改革经验，如何理解“投资于改革”化解地方债务？",
+    "url": "https://economy.caixin.com/2026-12-23/102517795.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-23T02:00:00",
+    "author": ""
+  },
+  {
+    "title": "面对面｜白重恩：跳出短期刺激，如何真正释放居民消费潜力？",
+    "url": "https://economy.caixin.com/2026-12-23/102517792.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2026-12-23T02:00:00",
     "author": ""
   },
   {
@@ -1107,12 +1269,12 @@
     "author": ""
   },
   {
-    "title": "美國國會通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
+    "title": "美國通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
     "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
     "source": "BBC 中文",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-22T05:56:39",
+    "published": "2026-12-23T03:34:21",
     "author": ""
   },
   {
@@ -1158,7 +1320,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T19:46:26",
-    "author": "iamronaldo · 980 pts · 553 comments"
+    "author": "iamronaldo · 1381 pts · 738 comments"
   },
   {
     "title": "Tell HN: Upvote interesting stories on /newest",
@@ -1167,7 +1329,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T16:16:01",
-    "author": "surprisetalk · 453 pts · 53 comments"
+    "author": "surprisetalk · 730 pts · 81 comments"
   },
   {
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -1176,16 +1338,34 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T15:58:09",
-    "author": "notfried · 1288 pts · 260 comments"
+    "author": "notfried · 1455 pts · 298 comments"
   },
   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "title": "Verified ZDR",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T20:33:31",
-    "author": "Seattle3503 · 333 pts · 151 comments"
+    "author": "Seattle3503 · 450 pts · 201 comments"
+  },
+  {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-23T00:28:03",
+    "author": "brushfoot · 413 pts · 47 comments"
+  },
+  {
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2026-12-22T22:02:33",
+    "author": "perks_12 · 270 pts · 59 comments"
   },
   {
     "title": "New York governor vetoes threat to the open web",
@@ -1194,16 +1374,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-21T22:11:36",
-    "author": "hn_acker · 285 pts · 67 comments"
+    "author": "hn_acker · 420 pts · 103 comments"
   },
   {
-    "title": "The Blood programming language",
-    "url": "https://github.com/anomalyco/blood",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-22T20:37:35",
-    "author": "closetheloopdev · 311 pts · 156 comments"
+    "published": "2026-12-23T01:42:43",
+    "author": "iamronaldo · 563 pts · 141 comments"
   },
   {
     "title": "Google got Gemini back to the frontier",
@@ -1212,16 +1392,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T19:47:35",
-    "author": "xnx · 239 pts · 90 comments"
-  },
-  {
-    "title": "Linux on Apple Silicon M1-M6",
-    "url": "https://aurorasilicon.org/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-22T13:38:26",
-    "author": "jgoyvaerts · 750 pts · 631 comments"
+    "author": "xnx · 382 pts · 175 comments"
   },
   {
     "title": "Ask HN: Best book you read in 2026?",
@@ -1230,25 +1401,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-22T15:24:53",
-    "author": "Insanity · 207 pts · 328 comments"
+    "author": "Insanity · 349 pts · 480 comments"
   },
   {
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "url": "https://www.intechopen.com/chapters/1241764",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2026-12-22T14:08:25",
-    "author": "Topfi · 489 pts · 163 comments"
-  },
-  {
-    "title": "Bosch launches official heat pump APIs for local and remote access",
-    "url": "https://developer.bosch-homecomfortgroup.com/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2026-12-22T11:36:06",
-    "author": "n03dic0de3 · 468 pts · 245 comments"
+    "published": "2026-12-22T20:37:35",
+    "author": "closetheloopdev · 449 pts · 228 comments"
   },
   {
     "title": "anthropics/anthropic-sdk-python 发布 v2.25.0",
@@ -1258,6 +1420,15 @@
     "region": "intl",
     "published": "2026-12-22T18:33:11",
     "author": "anthropic-sdks-releaser[bot]"
+  },
+  {
+    "title": "openai/openai-python 发布 v3.76.1",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-23T03:12:19",
+    "author": "openai-sdks[bot]"
   },
   {
     "title": "openai/openai-python 发布 v3.76.0",
@@ -1287,21 +1458,21 @@
     "author": "github-actions[bot]"
   },
   {
+    "title": "anthropics/claude-code 发布 v2.1.357",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-23T03:05:04",
+    "author": "claude-code-publisher[bot]"
+  },
+  {
     "title": "anthropics/claude-code 发布 v2.1.356",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
     "published": "2026-12-22T18:45:18",
-    "author": "claude-code-publisher[bot]"
-  },
-  {
-    "title": "anthropics/claude-code 发布 v2.1.355",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-22T05:55:45",
     "author": "claude-code-publisher[bot]"
   },
   {
@@ -1314,21 +1485,21 @@
     "author": "github-actions[bot]"
   },
   {
+    "title": "siyuan-note/siyuan 发布 v3.9.1-rc.3",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-rc.3",
+    "source": "GitHubRelease",
+    "topic": "GitHub 动态",
+    "region": "intl",
+    "published": "2026-12-23T03:02:50",
+    "author": "github-actions[bot]"
+  },
+  {
     "title": "siyuan-note/siyuan 发布 v3.9.1-rc.2",
     "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-rc.2",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
     "published": "2026-12-22T13:03:39",
-    "author": "github-actions[bot]"
-  },
-  {
-    "title": "siyuan-note/siyuan 发布 v3.9.1-rc.1",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1-rc.1",
-    "source": "GitHubRelease",
-    "topic": "GitHub 动态",
-    "region": "intl",
-    "published": "2026-12-22T02:29:16",
     "author": "github-actions[bot]"
   },
   {
@@ -1359,49 +1530,85 @@
     "author": "next-js-bot[bot]"
   },
   {
-    "title": "Unraveling the potential of short and long read sequencing for human genome profiling.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227385/",
+    "title": "Integrating relative fat mass (RFM) and anthropometric indicators to enhance BMI-based screening.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228664/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Aurélie Leduc, Asmae Bachr, Florian Sandron, Marc Delépine"
+    "author": "Ludovica Verde, Martina Galasso, Giuseppe Annunziata, Annamaria Colao"
   },
   {
-    "title": "Learning complex temporal dependencies via local synaptic plasticity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227242/",
+    "title": "Measuring development and making participation possible.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228656/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Julian Ng-Kee-Kwong, Mufeng Tang, Thomas Akam, Rafal Bogacz"
+    "author": "Silvia Perzolli, Dagmara Dimitriou, Gianluca Esposito"
   },
   {
-    "title": "Pseudo-RGB data transformation with deep-learning algorithms for improved Alzheimer's disease detection.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227212/",
+    "title": "Artificial intelligence in quality improvement: a comparative analysis of large language model and expert-selected methods in psychology and psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228444/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Md Akmol Masud, Sanjida Akter, Nadia Sultana, Md Biplob Hosen"
+    "author": "Mohammed Yousufuddin, Sammy T Murad, Farah Fleti, Hannah M Bethel"
   },
   {
-    "title": "Conscious monitoring brings spontaneous blinking into voluntary motor control.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227209/",
+    "title": "Feasibility and acceptability of integrating virtual reality into anatomy education: a randomised feasibility protocol.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228438/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Zengbo Xie, Qiuhai Yue, Huijun Wang, Feng Shu"
+    "author": "Laura Eccott, Andrea Moulson, Alexander Eckford, Chloé Langdale"
   },
   {
-    "title": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227165/",
+    "title": "Trauma retrieval, transfer and triage as interconnected emergency care pathways within organised trauma systems: A scoping review and evidence map.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228435/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2026",
-    "author": "Alina Herderich, Joanna Z Li, Praveen Nair, Anat Perry"
+    "author": "Christopher Barker Ward, Jacqueline Rappoport"
+  },
+  {
+    "title": "A Stackelberg Incentive Mechanism for Sustaining Participation in Federated Learning Across Heterogeneous Edge Nodes in Smart Cities",
+    "url": "http://arxiv.org/abs/2612.37269v1",
+    "source": "arXiv",
+    "topic": "供应链",
+    "region": "intl",
+    "published": "2026-12-22T15:18:24",
+    "author": "Mohammed El Hanjri, Abdellatif Kobbane, Hamidou Tembine"
+  },
+  {
+    "title": "High-Dimensional Contextual Simulation Optimization: A Divide-and-Conquer Approach with Application to Distribution Inventory Systems",
+    "url": "http://arxiv.org/abs/2612.34968v1",
+    "source": "arXiv",
+    "topic": "供应链",
+    "region": "intl",
+    "published": "2026-12-21T15:05:47",
+    "author": "Weiwei Fan, Jun Luo, Tong Wang, Xiaowei Zhang, Junkai Zhao"
+  },
+  {
+    "title": "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling",
+    "url": "http://arxiv.org/abs/2612.29763v1",
+    "source": "arXiv",
+    "topic": "供应链",
+    "region": "intl",
+    "published": "2026-12-17T23:00:24",
+    "author": "Ammar Kamoona, Hui Song, Mahdi Jalili, Peter McTaggart, Xinghuo Yu"
+  },
+  {
+    "title": "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people",
+    "url": "http://arxiv.org/abs/2612.22889v1",
+    "source": "arXiv",
+    "topic": "供应链",
+    "region": "intl",
+    "published": "2026-12-14T18:44:09",
+    "author": "Dan Cunha, Muhammad H. Zaman"
   },
   {
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -1438,15 +1645,6 @@
     "region": "cn",
     "published": "2026-12-21T07:32:00",
     "author": "方俊鸣"
-  },
-  {
-    "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
-    "url": "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source": "爱范儿",
-    "topic": "供应链",
-    "region": "cn",
-    "published": "2026-12-21T03:12:03",
-    "author": "彭海星"
   },
   {
     "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
