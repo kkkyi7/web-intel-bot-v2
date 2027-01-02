@@ -72,13 +72,31 @@
     "author": "Zaijia Yang, Chuanrui Zhang, Dikai Liu, Lu Shi, Ruihua Zhang, Duomin Wang, Ziwei Wang"
   },
   {
+    "title": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-02T02:42:33",
+    "author": "loganfrederick · 421 pts · 64 comments"
+  },
+  {
     "title": "Ask HN: What tools are you using to avoid AI lock in?",
     "url": "https://news.ycombinator.com/item?id=51147014",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
     "published": "2027-01-01T14:12:19",
-    "author": "newswangerd · 239 pts · 238 comments"
+    "author": "newswangerd · 492 pts · 442 comments"
+  },
+  {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-02T01:14:47",
+    "author": "simonw · 204 pts · 94 comments"
   },
   {
     "title": "TRELLIS.3",
@@ -87,7 +105,16 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2027-01-01T17:06:58",
-    "author": "lasajar · 670 pts · 228 comments"
+    "author": "lasajar · 781 pts · 249 comments"
+  },
+  {
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-01T13:29:19",
+    "author": "mattgodbolt · 226 pts · 101 comments"
   },
   {
     "title": "What if the bottleneck is software demand, not supply?",
@@ -96,34 +123,25 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2027-01-01T15:43:02",
-    "author": "lokicik · 468 pts · 444 comments"
+    "author": "lokicik · 573 pts · 501 comments"
   },
   {
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2027-01-01T12:46:10",
-    "author": "michalc · 877 pts · 199 comments"
+    "published": "2027-01-01T20:14:16",
+    "author": "ChrisArchitect · 216 pts · 71 comments"
   },
   {
-    "title": "Tell HN: Travis CI shutting down by July 2027",
-    "url": "https://news.ycombinator.com/item?id=51150413",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
     "source": "HackerNews",
     "topic": "AI大事",
     "region": "intl",
-    "published": "2027-01-01T18:48:35",
-    "author": "smsm42 · 317 pts · 84 comments"
-  },
-  {
-    "title": "The frustrations of Show HN in the AI age",
-    "url": "https://timjansen.id/p/feed/post/21",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2027-01-01T15:42:20",
-    "author": "tjansen · 288 pts · 178 comments"
+    "published": "2027-01-01T20:54:03",
+    "author": "freelaptops · 210 pts · 32 comments"
   },
   {
     "title": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -132,25 +150,7 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2027-01-01T13:04:49",
-    "author": "DGAP · 404 pts · 850 comments"
-  },
-  {
-    "title": "Newer Claude seems more willing to implement user tracking",
-    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2027-01-01T16:38:30",
-    "author": "ModelForge · 257 pts · 94 comments"
-  },
-  {
-    "title": "Chongqing on Cyberpunk 35mm",
-    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-    "source": "HackerNews",
-    "topic": "AI大事",
-    "region": "intl",
-    "published": "2027-01-01T16:32:13",
-    "author": "zdw · 203 pts · 54 comments"
+    "author": "DGAP · 522 pts · 1038 comments"
   },
   {
     "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -159,7 +159,61 @@
     "topic": "AI大事",
     "region": "intl",
     "published": "2026-12-31T18:35:42",
-    "author": "jasondavies · 1082 pts · 263 comments"
+    "author": "jasondavies · 1108 pts · 267 comments"
+  },
+  {
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-02T01:59:26",
+    "author": "p-s-v · 248 pts · 143 comments"
+  },
+  {
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-01T15:42:20",
+    "author": "tjansen · 362 pts · 220 comments"
+  },
+  {
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-01T18:48:35",
+    "author": "smsm42 · 384 pts · 99 comments"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "HackerNews",
+    "topic": "AI大事",
+    "region": "intl",
+    "published": "2027-01-01T16:38:30",
+    "author": "ModelForge · 296 pts · 106 comments"
+  },
+  {
+    "title": "AI 系统测试：新场景下的同源技术",
+    "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-02T11:00:00",
+    "author": "Ben Linders"
+  },
+  {
+    "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+    "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-02T10:00:00",
+    "author": "Sergio De Simone"
   },
   {
     "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
@@ -234,22 +288,58 @@
     "author": "Sergio De Simone"
   },
   {
-    "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-    "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+    "url": "https://www.qbitai.com/2027/01/520632.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-31T16:30:43",
-    "author": "高梦霞"
+    "published": "2027-01-01T14:33:22",
+    "author": "量子位的朋友们"
   },
   {
-    "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
-    "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
-    "source": "InfoQ 中文",
+    "title": "把AI训疯的研究，顶会ICLR给全满分",
+    "url": "https://www.qbitai.com/2027/01/520618.html",
+    "source": "量子位",
     "topic": "AI大事",
     "region": "cn",
-    "published": "2026-12-31T14:48:57",
-    "author": "李冬梅"
+    "published": "2027-01-01T08:24:00",
+    "author": "听雨"
+  },
+  {
+    "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+    "url": "https://www.qbitai.com/2027/01/520603.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-01T08:22:55",
+    "author": "听雨"
+  },
+  {
+    "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+    "url": "https://www.qbitai.com/2027/01/520542.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-01T07:36:24",
+    "author": "田, 晏林"
+  },
+  {
+    "title": "OpenAI也在偷偷回传用户隐私数据……",
+    "url": "https://www.qbitai.com/2027/01/520518.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-01T07:35:00",
+    "author": "田, 晏林"
+  },
+  {
+    "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "url": "https://www.qbitai.com/2027/01/520456.html",
+    "source": "量子位",
+    "topic": "AI大事",
+    "region": "cn",
+    "published": "2027-01-01T07:31:09",
+    "author": "田, 晏林"
   },
   {
     "title": "这年头具身大模型的就业面，属实有点广了啊…",
@@ -277,60 +367,6 @@
     "region": "cn",
     "published": "2026-12-31T07:51:19",
     "author": "程浅"
-  },
-  {
-    "title": "清华三兄弟：Skydive还需要更本质的创新",
-    "url": "https://www.qbitai.com/2026/12/520348.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T07:40:32",
-    "author": "闻乐"
-  },
-  {
-    "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-    "url": "https://www.qbitai.com/2026/12/520322.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T06:30:02",
-    "author": "衡宇"
-  },
-  {
-    "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-    "url": "https://www.qbitai.com/2026/12/520317.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T05:28:39",
-    "author": "量子位的朋友们"
-  },
-  {
-    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-    "url": "https://www.qbitai.com/2026/12/520306.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T05:21:39",
-    "author": "量子位的朋友们"
-  },
-  {
-    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-    "url": "https://www.qbitai.com/2026/12/520277.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T03:41:23",
-    "author": "林, 方舟"
-  },
-  {
-    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-    "url": "https://www.qbitai.com/2026/12/520260.html",
-    "source": "量子位",
-    "topic": "AI大事",
-    "region": "cn",
-    "published": "2026-12-31T03:16:53",
-    "author": "量子位的朋友们"
   },
   {
     "title": "0x0funky/agent-sprite-forge",
@@ -1098,67 +1134,130 @@
     "author": ""
   },
   {
-    "title": "伊斯兰革命卫队：对美以发动代号为“明确胜利”的首轮反击",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34837870",
+    "title": "讲座预告｜人工智能时代的技术哲学",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839559",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T01:20:32",
-    "author": "李健南/央视新闻"
+    "published": "2027-01-02T07:46:47",
+    "author": "澎湃新闻 整理"
   },
   {
-    "title": "人民日报评论员：立己达人、美美与共、同行大道",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34837197",
+    "title": "伊朗宣布延长领空关闭时间至1月3日中午",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839640",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T00:58:12",
-    "author": "本报评论员/人民日报"
+    "published": "2027-01-02T07:44:29",
+    "author": "周宣/央视新闻"
   },
   {
-    "title": "2026年政策利率、LPR保持稳定，2027年调整空间几何",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34823886",
+    "title": "国台办主任发表新年寄语：交流桥梁越架越多，统一大势越来越明",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839514",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T00:57:12",
-    "author": "澎湃新闻记者 陈月石"
+    "published": "2027-01-02T07:29:32",
+    "author": "“国务院台办”微信公号"
   },
   {
-    "title": "经济日报：外部围堵挡不住中国芯片突破",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34837412",
+    "title": "锂电行业首张年度成绩单成色如何？规模猛进、利润承压、市值回撤",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839449",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T00:55:14",
-    "author": "黄鑫/经济日报"
+    "published": "2027-01-02T07:12:15",
+    "author": "澎湃新闻记者 贺梨萍"
   },
   {
-    "title": "以军总参谋长下令大规模增兵应对潜在多战线局势",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34837676",
+    "title": "美以再次袭击伊朗，驻科威特使馆提醒中国公民加强安全防范",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839526",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T00:49:11",
-    "author": "赵兵/央视新闻"
+    "published": "2027-01-02T07:10:06",
+    "author": "李超/央视新闻"
   },
   {
-    "title": "潮之所向｜“90后”院士汪品先：科学上我最后要做的事",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34821830",
+    "title": "马上测丨实测10家医院线上适老化服务：挂号要7-11步，有的要老人填职业和单位",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34833450",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-02T00:17:07",
-    "author": "澎湃新闻记者 邹佳雯 邹桥"
+    "published": "2027-01-02T07:09:41",
+    "author": "澎湃新闻马上测 薛莎莎 吴琪 实习生 陈霜 陈芷若"
   },
   {
-    "title": "新年第一天，多位省级党政“一把手”看望元旦假期值班人员",
-    "url": "https://m.thepaper.cn/newsDetail_forward_34835313",
+    "title": "伊朗称打击美海军第五舰队设施",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34839517",
     "source": "澎湃新闻",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-01T23:59:25",
-    "author": "澎湃新闻记者 蒋子文"
+    "published": "2027-01-02T07:02:35",
+    "author": "周宣/央视新闻"
+  },
+  {
+    "title": "以色列媒体称评估认为伊朗最高领袖遇袭身亡",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34838934",
+    "source": "澎湃新闻",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T04:24:42",
+    "author": "@新华社"
+  },
+  {
+    "title": "解读｜直指伊朗最高领袖：美以为何选在此时发动“斩首式”空袭？",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34838650",
+    "source": "澎湃新闻",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T04:19:50",
+    "author": "澎湃新闻记者 李怡彬"
+  },
+  {
+    "title": "2026年大宗商品盘点：布油涨48%领跑，黄金跌超17%，白银跌逾四成垫底",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34836287",
+    "source": "澎湃新闻",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T04:01:21",
+    "author": "澎湃新闻记者 孙铭蔚"
+  },
+  {
+    "title": "特朗普详述为何再次对伊动武 伊朗称全面报复将不限国界",
+    "url": "https://international.caixin.com/2027-01-02/102521474.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T04:54:22",
+    "author": ""
+  },
+  {
+    "title": "特朗普估计穆杰塔巴身亡概率或达70% 称对美伊重启谈判不感兴趣",
+    "url": "https://international.caixin.com/2027-01-02/102521471.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T04:30:39",
+    "author": ""
+  },
+  {
+    "title": "【周刊提前读】民间投资活力待激活 护航民营经济仍须综合施策",
+    "url": "https://database.caixin.com/2027-01-02/102521387.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T02:04:55",
+    "author": ""
+  },
+  {
+    "title": "美以重启对伊朗大规模军事打击 美媒称伊最高领袖所在地堡遭袭",
+    "url": "https://international.caixin.com/2027-01-02/102521374.html",
+    "source": "财新网",
+    "topic": "世界时事",
+    "region": "cn",
+    "published": "2027-01-02T01:30:24",
+    "author": ""
   },
   {
     "title": "特朗普签署网联汽车安全法案 对中国汽车关上大门",
@@ -1170,40 +1269,22 @@
     "author": ""
   },
   {
-    "title": "历时六年 《中国人民银行法》完成修订",
-    "url": "https://finance.caixin.com/2027-01-01/102521323.html",
-    "source": "财新网",
+    "title": "以色列评估：伊朗最高领袖遇袭身亡",
+    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914976.shtml",
+    "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2027-01-01T04:50:03",
-    "author": ""
+    "published": "2027-01-02T05:04:00",
+    "author": "雷逸鸥"
   },
   {
-    "title": "大西洋观察｜中英关系的底色与成色：写在两国大使级外交关系55周年之际",
-    "url": "https://international.caixin.com/2026-12-31/102521246.html",
-    "source": "财新网",
+    "title": "特朗普放话：伊朗最高领袖身亡的概率，最高七成",
+    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_02_914964.shtml",
+    "source": "观察者网",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-31T13:50:34",
-    "author": ""
-  },
-  {
-    "title": "境外债重组刚满一年 碧桂园再度停止偿债",
-    "url": "https://www.caixin.com/2026-12-31/102521235.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-31T13:30:08",
-    "author": ""
-  },
-  {
-    "title": "美精炼铜关税落地 拉涨全球铜价",
-    "url": "https://www.caixin.com/2026-12-31/102521232.html",
-    "source": "财新网",
-    "topic": "世界时事",
-    "region": "cn",
-    "published": "2026-12-31T13:24:35",
-    "author": ""
+    "published": "2027-01-02T03:20:00",
+    "author": "雷逸鸥"
   },
   {
     "title": "特朗普：导弹、空中力量和无人机袭击伊朗，史上罕见",
@@ -1278,22 +1359,22 @@
     "author": "冯雪"
   },
   {
-    "title": "美国“洗衣粉”开战戏码，何时休？",
-    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_31_914668.shtml",
-    "source": "观察者网",
+    "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+    "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-31T01:24:00",
-    "author": "冯雪"
+    "published": "2027-01-02T04:26:32",
+    "author": ""
   },
   {
-    "title": "古巴强硬回应：不会在美帝国面前下跪",
-    "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_31_914659.shtml",
-    "source": "观察者网",
+    "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+    "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
     "topic": "世界时事",
     "region": "cn",
-    "published": "2026-12-30T23:04:00",
-    "author": "冯雪"
+    "published": "2027-01-02T03:35:07",
+    "author": ""
   },
   {
     "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
@@ -1359,13 +1440,31 @@
     "author": ""
   },
   {
+    "title": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-02T02:42:33",
+    "author": "loganfrederick · 421 pts · 65 comments"
+  },
+  {
     "title": "Ask HN: What tools are you using to avoid AI lock in?",
     "url": "https://news.ycombinator.com/item?id=51147014",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
     "published": "2027-01-01T14:12:19",
-    "author": "newswangerd · 241 pts · 239 comments"
+    "author": "newswangerd · 492 pts · 443 comments"
+  },
+  {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-02T01:14:47",
+    "author": "simonw · 204 pts · 96 comments"
   },
   {
     "title": "TRELLIS.3",
@@ -1374,7 +1473,16 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2027-01-01T17:06:58",
-    "author": "lasajar · 672 pts · 228 comments"
+    "author": "lasajar · 781 pts · 249 comments"
+  },
+  {
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-01T13:29:19",
+    "author": "mattgodbolt · 227 pts · 101 comments"
   },
   {
     "title": "What if the bottleneck is software demand, not supply?",
@@ -1383,34 +1491,25 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2027-01-01T15:43:02",
-    "author": "lokicik · 468 pts · 445 comments"
+    "author": "lokicik · 574 pts · 501 comments"
   },
   {
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2027-01-01T12:46:10",
-    "author": "michalc · 877 pts · 199 comments"
+    "published": "2027-01-01T20:14:16",
+    "author": "ChrisArchitect · 216 pts · 71 comments"
   },
   {
-    "title": "Tell HN: Travis CI shutting down by July 2027",
-    "url": "https://news.ycombinator.com/item?id=51150413",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
     "source": "HackerNews",
     "topic": "技术圈",
     "region": "intl",
-    "published": "2027-01-01T18:48:35",
-    "author": "smsm42 · 317 pts · 84 comments"
-  },
-  {
-    "title": "The frustrations of Show HN in the AI age",
-    "url": "https://timjansen.id/p/feed/post/21",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2027-01-01T15:42:20",
-    "author": "tjansen · 288 pts · 179 comments"
+    "published": "2027-01-01T20:54:03",
+    "author": "freelaptops · 210 pts · 32 comments"
   },
   {
     "title": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -1419,25 +1518,7 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2027-01-01T13:04:49",
-    "author": "DGAP · 405 pts · 851 comments"
-  },
-  {
-    "title": "Newer Claude seems more willing to implement user tracking",
-    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2027-01-01T16:38:30",
-    "author": "ModelForge · 257 pts · 94 comments"
-  },
-  {
-    "title": "Chongqing on Cyberpunk 35mm",
-    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-    "source": "HackerNews",
-    "topic": "技术圈",
-    "region": "intl",
-    "published": "2027-01-01T16:32:13",
-    "author": "zdw · 203 pts · 54 comments"
+    "author": "DGAP · 523 pts · 1038 comments"
   },
   {
     "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -1446,15 +1527,51 @@
     "topic": "技术圈",
     "region": "intl",
     "published": "2026-12-31T18:35:42",
-    "author": "jasondavies · 1082 pts · 263 comments"
+    "author": "jasondavies · 1108 pts · 267 comments"
   },
   {
-    "title": "siyuan-note/siyuan 发布 v3.9.2-alpha.6",
-    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.2-alpha.6",
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-02T01:59:26",
+    "author": "p-s-v · 249 pts · 143 comments"
+  },
+  {
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-01T15:42:20",
+    "author": "tjansen · 362 pts · 220 comments"
+  },
+  {
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-01T18:48:35",
+    "author": "smsm42 · 384 pts · 99 comments"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "HackerNews",
+    "topic": "技术圈",
+    "region": "intl",
+    "published": "2027-01-01T16:38:30",
+    "author": "ModelForge · 296 pts · 106 comments"
+  },
+  {
+    "title": "siyuan-note/siyuan 发布 v3.9.2-beta.1",
+    "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.2-beta.1",
     "source": "GitHubRelease",
     "topic": "GitHub 动态",
     "region": "intl",
-    "published": "2027-01-01T04:34:27",
+    "published": "2027-01-02T03:07:00",
     "author": "github-actions[bot]"
   },
   {
@@ -1467,49 +1584,49 @@
     "author": "next-js-bot[bot]"
   },
   {
-    "title": "Variability in Echocardiographic Reporting in Adults with Sickle Cell Disease Across Centers: A Case for Standardization.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43265510/",
+    "title": "Pegcetacoplan versus Avacincaptad Pegol in Geographic Atrophy: A 24-Month Anchored Matching-Adjusted Indirect Comparison.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265676/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2027",
-    "author": "Najibah Galadanci, Abdelrhman Mohammed, Jane A Little, Elizabeth Sue Klings"
+    "author": "Paul Hahn, Dilsher S Dhoot, Ivan J Suñer, Sunir Garg"
   },
   {
-    "title": "Loneliness in two forager-farmer populations of the Bolivian Amazon: A test of the modernization-mismatch hypothesis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43265476/",
+    "title": "Predicting Phonological And Speaker-Related Information During Speech Comprehension.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265674/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2027",
-    "author": "M Katherine Sayre, Erwin Gutierrez Cayuba, Daniel Cummings, Daniel Eid Rodriguez"
+    "author": "Xing Zhou, Keke Yu, Shuqi Yin, Qingqing Qu"
   },
   {
-    "title": "Mental Stress Mitigation with taVNS: A Multimodal EEG, fNIRS, and Autonomic Biomarker Analysis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43265413/",
+    "title": "A review of key trauma studies impacting clinical practice.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265649/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2027",
-    "author": "Nour Faris Ali, Usman Tariq, Hasan Al-Nashash"
+    "author": "Lisa Cannada, Julie Adams"
   },
   {
-    "title": "UrbanTrace: LLM-Assisted Discovery and Semantics-Aware Integration of Spatial Data.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43265407/",
+    "title": "Effects of exogenous recombinant ApoE4 on microglial inflammatory responses and debris retention: potential contribution of the C-terminal lipid-binding domain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265632/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2027",
-    "author": "Sonia Castelo, Eden Wu, Joao Rulff, Harish Doraiswamy"
+    "author": "Zhen-Jie Feng, Xin-Mei Zhang, Jian-Mei Li, Fan Li"
   },
   {
-    "title": "Beyond the Post Hoc User Study: Modeling Visual Decision-Making with Active Inference.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43265396/",
+    "title": "Threshold-dependent effects of cognitive reserve on tau-related cognitive decline: A longitudinal tau-PET study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265582/",
     "source": "PubMed",
     "topic": "心理学",
     "region": "intl",
     "published": "2027",
-    "author": "Harrison J Goldwyn, Graham Johnson, Christopher Ibarra, Lace Padilla"
+    "author": "Kang Ko, Dahyun Yi, Min Soo Byun, Joon Hyung Jung"
   },
   {
     "title": "From Calendar Dates to Holiday Phases: A Transformer With Hierarchical Event Memory for Multi-Store Sales Forecasting",
